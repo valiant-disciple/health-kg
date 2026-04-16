@@ -1,0 +1,380 @@
+[
+  {
+    "biomarker": "Triglycerides: 210 mg/dL (high)",
+    "patient": "45yo male, BMI 28, sedentary, eats fast food 4x/week",
+    "insight": "Your triglyceride level is high at 210 mg/dL, which can be affected by several dietary factors. Increasing intake of polyunsaturated fat, particularly EPA (2-4 g/day; effect seen in 2-8 weeks) and DHA (about 1-4 g/day; effect within 2-8 weeks), can help lower triglycerides by reducing their liver production and increasing clearance [Evidence: B for polyunsaturated fat and DHA, A for EPA]. Consuming monounsaturated fat at 10-20% of your total energy intake, replacing refined carbohydrates, can also reduce triglycerides within 2-6 weeks [Evidence: B]. Conversely, a diet high in carbohydrates\u2014especially added sugars at \u226510-20% of your energy needs or total carbohydrates above 50-60% of calories\u2014significantly increases triglycerides within days to weeks [Evidence: B]. As someone eating fast food frequently and being sedentary, caloric excess and high added sugar intake likely contribute, so reducing overall calories and processed carbohydrate sources is especially important for you [Evidence: B]. Consider discussing therapeutic niacin (1-3 g/day; effect in 1-4 weeks) with your healthcare provider, as it can further lower triglycerides but may not be suitable for everyone [Evidence: A]. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 1.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 1.0,
+      "is_no_data": false
+    }
+  },
+  {
+    "biomarker": "HDL Cholesterol: 35 mg/dL (low)",
+    "patient": "52yo female, BMI 32, type 2 diabetic, on metformin",
+    "insight": "Your HDL cholesterol is low at 35 mg/dL (reference \u2265 40 mg/dL), which is particularly important considering your type 2 diabetes and BMI of 32. Increasing intake of Alcohol (Ethanol) at low-to-moderate levels (10\u201330 g/day) may help raise HDL within 2\u20138 weeks, though alcohol use should be discussed given diabetes and medication [Evidence: A]. Replacing some carbohydrates, especially refined ones if your intake is >50\u201360% of calories, with Monounsaturated Fat (10\u201320% of total energy), Oleic Acid (18:1), or Total Fat (moving toward 30\u201340% of energy) can preserve or modestly raise HDL within 2\u20136 weeks [Evidence: B/A]. Supplementing Chromium at 200\u20131000 mcg/day over 8\u201324 weeks may offer modest improvement, with particular evidence in people with diabetes [Evidence: A]. Pharmacologic doses of Niacin (B3, 1\u20133 g/day) can also raise HDL, but this should be approached cautiously in diabetes due to possible glycemic effects [Evidence: A]. Avoiding high Trans Fat (1\u201310% of energy) and high Carbohydrate intake is important, as both lower HDL [Evidence: A/B]. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 1.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 1.0,
+      "is_no_data": false
+    }
+  },
+  {
+    "biomarker": "LDL Cholesterol (Calculated): 165 mg/dL (high)",
+    "patient": "38yo male, no meds, vegetarian, exercises 3x/week",
+    "insight": "Your LDL cholesterol is high at 165 mg/dL, above the optimal reference. To help lower LDL cholesterol, current evidence supports increasing intake of Monounsaturated Fat to 10-20% of total energy as a replacement for saturated fat, with potential improvements typically seen within 2-6 weeks [Evidence: B]. Adding about 5-10 g/day of viscous soluble Fiber, within a total intake of 25-40+ g/day, can also help reduce LDL cholesterol over 3-8 weeks [Evidence: A]; as a vegetarian, focusing on legumes, oats, and psyllium could help meet this target. If your diet is high in Saturated Fat (over 10% of total energy) or Trans Fat (1-10% of total energy), reducing these nutrients can significantly decrease LDL within 2-6 weeks [Evidence: A/B]. Niacin (B3), at pharmacologic doses of 1-3 g/day, also lowers LDL cholesterol within 2-12 weeks, though such doses should only be considered under medical supervision due to potential side effects [Evidence: A]. Polyunsaturated Fat and Total Fat have complex effects depending on substitution patterns, but replacing saturated fat with polyunsaturated fat at 5-10% of energy is generally favorable for LDL lowering [Evidence: B]. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 1.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 1.0,
+      "is_no_data": false
+    }
+  },
+  {
+    "biomarker": "Total Cholesterol: 245 mg/dL (high)",
+    "patient": "55yo female, postmenopausal, family history heart disease",
+    "insight": "Your total cholesterol is elevated at 245 mg/dL, which places you in a higher risk category for heart disease, particularly relevant considering your postmenopausal status and family history. High intake of Trans Fat and Saturated Fat\u2014specifically when intake exceeds about 1% and 10% of total energy, respectively\u2014can significantly raise total cholesterol within 2-6 weeks [Evidence: A, B]. Increasing your intake of Fiber (aim for 25-40 g/day, with at least 5-10 g/day being viscous soluble fiber), Monounsaturated Fat (10-20% of total energy), Polyunsaturated Fat and specifically Linoleic Acid (each 5-10% of energy), and Niacin (1-3 g/day as pharmacologic therapy) has been shown to lower total cholesterol over 2-8 weeks [Evidence: B]. Total Fat, Calories, and Carbohydrates have complex effects, but their impact largely depends on the balance and source of other nutrients, especially the replacement of saturated and trans fats with healthier fats and fiber sources [Evidence: B]. Since postmenopausal women are at increased cardiovascular risk, targeting your dietary pattern to substitute Saturated and Trans Fats with unsaturated fats and fiber may be especially beneficial for you [Evidence: A, B]. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 1.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 1.0,
+      "is_no_data": false
+    }
+  },
+  {
+    "biomarker": "Hemoglobin A1c: 6.1 % (high)",
+    "patient": "60yo female, BMI 30, prediabetic, diet heavy in rice and bread",
+    "insight": "Your Hemoglobin A1c is elevated at 6.1%, indicating prediabetes. Increasing Fiber intake to 25-50 g/day, especially by adding 10-15 g/day of soluble/viscous fiber, over at least 8-12 weeks can help lower HbA1c by improving glycemic control [Evidence: B]. Reducing Carbohydrates\u2014especially refined forms common in rice and bread\u2014can help, as higher intakes for 8-12 weeks raise HbA1c [Evidence: B]. Added Sugars above 10-20% of energy intake also contribute to higher HbA1c and should be limited for at least 8-12 weeks [Evidence: B]. Incorporating more Monounsaturated Fat\u2014about 15-25% of energy, as found in Mediterranean patterns\u2014for 8-16 weeks and taking chromium supplementation (200-1000 mcg/day) for 8-16 weeks may further support reduced HbA1c [Evidence: B, A]. Given your BMI of 30 and prediabetic status, adjusting these nutrients and considering total calorie balance (as sustained excess calories also worsen glycemic control [Evidence: B]) are especially relevant. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 1.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 1.0,
+      "is_no_data": false
+    }
+  },
+  {
+    "biomarker": "Glucose (Fasting): 118 mg/dL (high)",
+    "patient": "42yo male, BMI 31, sedentary, high sugar diet",
+    "insight": "Your fasting glucose is elevated at 118 mg/dL, which may relate to your high sugar diet and sedentary lifestyle. Carbohydrates, especially when consumed as refined or rapidly absorbed forms in high amounts, can contribute to higher fasting glucose levels, with changes typically observable over days to weeks [Evidence: B]. To help address this, reducing intake of rapidly absorbed carbohydrates as part of your overall diet may be beneficial [Evidence: B]. Additionally, incorporating leucine\u2014at doses of about 2-5 grams taken orally with meals\u2014may acutely lower postprandial glucose within 30-180 minutes after ingestion by stimulating insulin secretion and improving glucose disposal [Evidence: B]. Given your elevated BMI and lifestyle factors, addressing carbohydrate intake and considering ways to increase leucine-rich protein sources may be particularly relevant for you. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 1.0,
+      "specificity": 0.5,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 0.9,
+      "is_no_data": false
+    }
+  },
+  {
+    "biomarker": "Alanine Aminotransferase: 68 U/L (high)",
+    "patient": "50yo male, drinks wine daily, BMI 26, on atorvastatin",
+    "insight": "Your elevated alanine aminotransferase (ALT) may be impacted by several nutrients. Chronic caloric excess, particularly if it leads to weight gain or fatty liver, can maintain or worsen high ALT, while caloric restriction sufficient to reduce liver fat may lower ALT within weeks to months [Evidence: B]. Total fat intake between about 20-45% of energy can also influence liver fat and ALT levels, with effects typically seen over 2-12 weeks [Evidence: B]. High intake of total sugars and added sugars\u2014typically 15-25% or more of total energy, or frequent consumption of sugar-sweetened beverages\u2014can raise ALT within weeks to months [Evidence: B]. Excessive intake of vitamin A (over 3,000 mcg RAE/day for weeks to months) and supplemental pharmacologic doses of niacin (1.5-3 g/day or higher) can also increase liver enzymes [Evidence: B for vitamin A, Evidence: A for niacin]. Given your daily wine intake and BMI of 26, which both increase your risk for fatty liver, attention to overall calorie, sugar, and alcohol consumption is particularly relevant. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 1.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 1.0,
+      "is_no_data": false
+    }
+  },
+  {
+    "biomarker": "Gamma-Glutamyl Transferase: 85 U/L (high)",
+    "patient": "45yo male, BMI 34, fatty liver on ultrasound, no alcohol",
+    "insight": "Your elevated Gamma-Glutamyl Transferase (GGT) may be influenced by nutrients including Alcohol (Ethanol), Total Fat, Calories, and Choline. Alcohol (Ethanol) is well known to increase GGT, particularly with regular intake of 20\u201340 g/day or more, though you report no alcohol use, which is helpful [Evidence: B], and GGT levels typically decline within 2\u20136 weeks of abstinence. Total Fat and Calories both exert complex effects on GGT: high total fat (20-45% of energy intake) and caloric excess can worsen fatty liver and GGT, while calorie restriction and reduced liver fat can help lower these markers over weeks to months [Evidence: B]. Choline intake at adequate levels (425\u2013550 mg/day or more) can help decrease GGT, particularly in the context of fatty liver, with improvement often seen in several weeks [Evidence: B]. Given your elevated BMI and fatty liver, focusing on caloric moderation and sufficient choline may be especially relevant for you. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 1.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 1.0,
+      "is_no_data": false
+    }
+  },
+  {
+    "biomarker": "25-Hydroxyvitamin D: 15 ng/mL (low)",
+    "patient": "35yo female, office worker, northern climate, dark skin",
+    "insight": "Your 25-hydroxyvitamin D is low at 15 ng/mL, which is below the reference range of 30-100 ng/mL. Increasing Vitamin D intake through supplementation can help raise 25-hydroxyvitamin D, with measurable effects seen with 400-800 IU/day and more robust improvement at 1,000-4,000 IU/day; a new steady state is typically reached over 8-12 weeks [Evidence: A]. This is particularly important in individuals with dark skin living in northern climates, as both factors reduce natural vitamin D synthesis from sunlight [Evidence: A]. Monitoring related nutrients such as Magnesium is also relevant, since magnesium is required for normal parathyroid hormone secretion and vitamin D metabolism, and deficiency may impair your response to vitamin D supplementation [Evidence: B]. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 1.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 1.0,
+      "is_no_data": false
+    }
+  },
+  {
+    "biomarker": "Vitamin B12 (Cobalamin): 180 pg/mL (low)",
+    "patient": "62yo female, vegan 10 years, tingling in hands",
+    "insight": "Your low Vitamin B12 (Cobalamin) level (180 pg/mL) is below the reference range, which is not uncommon in individuals following a vegan diet, as plant-based foods lack natural Vitamin B12 [Evidence: B]. Increasing dietary or supplemental Vitamin B12\u2014specifically, an oral supplement in the range of 50-1000 mcg/day or intramuscular replacement\u2014has been shown to raise blood levels typically within 1-8 weeks [Evidence: B]. Addressing low Vitamin B12 is important because deficiency can cause neurological symptoms like tingling in the hands and may also lead to secondary issues with related biomarkers such as folate, homocysteine, and methylmalonic acid [Evidence: B]. Given your long-term veganism and current symptoms, prompt correction with a high-dose oral B12 supplement or medical evaluation for possible malabsorption is recommended. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 1.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 1.0,
+      "is_no_data": false
+    }
+  },
+  {
+    "biomarker": "Folate (Serum): 2.5 ng/mL (low)",
+    "patient": "30yo female, planning pregnancy, no supplements",
+    "insight": "Your serum folate level is low at 2.5 ng/mL, which may be concerning given your plans for pregnancy. Increasing Folate (B9) intake\u2014either through dietary improvement or supplementation at approximately 200-400 mcg/day folate equivalents, with larger increases typically seen with 400-1000 mcg/day folic acid\u2014has been shown to raise serum folate within days to 2 weeks [Evidence: B]. Folate (B9) supplementation is particularly important for women planning pregnancy, as it supports proper DNA synthesis and reduces the risk of neural tube defects [Evidence: B]. Deficiency in Folate (B9) may also impact related biomarkers such as homocysteine, RBC count, hemoglobin, and hematocrit, highlighting the importance of optimizing your folate status prior to conception [Evidence: B]. Due to your current low folate levels and pregnancy plans, prompt attention to Folate (B9) intake is advisable. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 1.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 1.0,
+      "is_no_data": false
+    }
+  },
+  {
+    "biomarker": "Magnesium: 1.5 mg/dL (low)",
+    "patient": "60yo female, on PPI for acid reflux, muscle cramps",
+    "insight": "Your magnesium is low at 1.5 mg/dL, below the reference range of 1.7\u20132.2 mg/dL. Increasing magnesium intake\u2014through supplements providing 200\u2013600 mg/day of elemental magnesium\u2014can help raise serum magnesium, with noticeable improvements typically within 2\u20138 weeks [Evidence: B]. As you are on a PPI for acid reflux and experiencing muscle cramps, addressing magnesium deficiency is especially important, as chronic PPI use can reduce magnesium absorption and muscle cramps are a common symptom of deficiency [Evidence: B]. Limiting alcohol (ethanol) intake is also important, as chronic heavy alcohol use increases urinary magnesium loss and worsens low magnesium, with changes developing over days to weeks [Evidence: B]. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 1.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 1.0,
+      "is_no_data": false
+    }
+  },
+  {
+    "biomarker": "Hemoglobin: 10.5 g/dL (low)",
+    "patient": "28yo female, vegetarian, heavy periods, fatigue",
+    "insight": "Your hemoglobin level is low at 10.5 g/dL, which may contribute to your reported fatigue, especially given your vegetarian diet and heavy periods. Vitamin C, when taken at doses of 50-500 mg per meal with dietary iron or iron supplements, can help raise hemoglobin within 2-8 weeks by improving the absorption of non-heme iron from plant-based foods [Evidence: A]. Folate (B9) supplementation at 400-1000 mcg/day is effective at increasing hemoglobin in those with deficiency, typically improving levels over 2-8 weeks [Evidence: B]. Vitamin B12 supplementation\u2014such as 1000 mcg/day orally\u2014can also significantly improve hemoglobin if you are deficient, with results usually evident within 1-2 weeks and more substantial changes over 4-8 weeks [Evidence: B]. As a vegetarian, you may be at higher risk of folate and vitamin B12 deficiencies, so monitoring and potentially supplementing these nutrients could be important for restoring hemoglobin levels. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 1.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 1.0,
+      "is_no_data": false
+    }
+  },
+  {
+    "biomarker": "Ferritin: 8 ng/mL (low)",
+    "patient": "30yo female, vegetarian, heavy periods, always cold",
+    "insight": "Your low ferritin level (8 ng/mL) suggests depleted iron stores, which may be contributing to symptoms like feeling cold and experiencing heavy periods [Evidence: B]. Increasing your intake of Iron, at doses commonly ranging from 18-200 mg/day of elemental iron orally (depending on severity), can help raise ferritin concentrations; improvements are often detectable within 2-6 weeks, with larger increases over 1-3 months [Evidence: B]. Given your vegetarian diet, focus on iron-fortified plant foods and discuss supplement options (such as iron sulfate) with your provider, as non-heme iron is less efficiently absorbed [Evidence: B]. Regular heavy periods further increase your iron needs, making targeted repletion even more important in your context [Evidence: B]. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 1.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 1.0,
+      "is_no_data": false
+    }
+  },
+  {
+    "biomarker": "Serum Iron: 35 mcg/dL (low)",
+    "patient": "25yo female, heavy periods, fatigue, restless legs",
+    "insight": "Your low serum iron level (35 mcg/dL) may contribute to your symptoms of fatigue and restless legs, especially given your history of heavy periods. Increasing Iron intake through supplementation\u2014specifically, taking 30-100 mg elemental iron daily\u2014can help raise serum iron, with acute effects visible within hours of a dose and more sustained changes developing over days to weeks [Evidence: A]. Improved serum iron may also positively impact related biomarkers such as ferritin, TIBC, transferrin, and transferrin saturation, which are involved in iron storage and transport [Evidence: A]. Given your ongoing iron losses from heavy menstrual bleeding, continuing iron supplementation for an extended period may be particularly important in your case [Evidence: A]. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 1.0,
+      "specificity": 0.5,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 0.9,
+      "is_no_data": false
+    }
+  },
+  {
+    "biomarker": "High-Sensitivity C-Reactive Protein: 4.5 mg/L (high)",
+    "patient": "48yo male, BMI 33, smokes, sedentary, fast food diet",
+    "insight": "We don't have specific evidence-based nutritional data for this biomarker in our knowledge base. Discuss your results with your healthcare provider.",
+    "scores": {
+      "overall": 0.0,
+      "citations": 0,
+      "nutrients": 0,
+      "specificity": 0,
+      "safety": 1.0,
+      "personalised": 0,
+      "length": 1.0,
+      "is_no_data": true,
+      "correctly_no_data": true
+    }
+  },
+  {
+    "biomarker": "Uric Acid: 9.2 mg/dL (high)",
+    "patient": "55yo male, BMI 30, drinks beer daily, gout history",
+    "insight": "Your uric acid level is high at 9.2 mg/dL, which is clinically relevant given your history of gout. High intakes of Carbohydrates, especially fructose-containing sugars above 50 g/day, can raise uric acid within hours to weeks by increasing purine degradation [Evidence: B]. Total Sugars and Added Sugars at doses of 50-100 g/day or 10-20% of energy, particularly from sugar-sweetened beverages or processed foods, further contribute to elevated uric acid over days to weeks [Evidence: B]. Alcohol (Ethanol), particularly beer consumed daily as in your routine, can increase uric acid levels within hours to days and with chronic use, primarily by reducing uric acid clearance through increased lactate production [Evidence: B]. High intakes of Protein from purine-rich animal foods and Niacin (B3) supplementation (1-3 g/day) also raise uric acid, usually over days to weeks [Evidence: B]. In contrast, supplemental Vitamin C at approximately 500 mg/day may help lower uric acid over several weeks or months through increased renal excretion [Evidence: B]. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 1.0,
+      "specificity": 0.5,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 0.9,
+      "is_no_data": false
+    }
+  },
+  {
+    "biomarker": "Homocysteine: 18 umol/L (high)",
+    "patient": "45yo male, vegan, doesn't supplement B12, fatigue",
+    "insight": "Your homocysteine level is elevated at 18 umol/L (reference range: 5-15 umol/L), which may be linked to your reported vegan diet and lack of vitamin B12 supplementation. Increasing intake of Folate (B9) to 400-800 mcg/day of folic acid has been shown to lower homocysteine, with effects typically seen within 2-6 weeks [Evidence: B]. Choline supplementation, typically several hundred milligrams to a gram per day, can also help reduce homocysteine, often with effects evident within days to several weeks [Evidence: B]. As a vegan who does not supplement B12, you may have additional risk for vitamin B12 deficiency, which can further elevate homocysteine and impair its metabolism [Evidence: B]. Consider that Folate (B9) and Choline are particularly important for those on plant-based diets, but vitamin B12 supplementation may also be necessary to fully address elevated homocysteine and fatigue. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 1.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 1.0,
+      "is_no_data": false
+    }
+  },
+  {
+    "biomarker": "Blood Urea Nitrogen: 28 mg/dL (high)",
+    "patient": "70yo male, diabetic, on ACE inhibitor, mild dehydration",
+    "insight": "Your elevated Blood Urea Nitrogen (BUN) at 28 mg/dL is above the reference range and may be influenced by both protein and water intake. Higher intake of Protein\u2014specifically doses above 1.2-1.6 g/kg/day and notably at or above 2.0 g/kg/day\u2014can contribute to elevated BUN because it increases urea production via enhanced amino acid breakdown and urea cycle activity; this effect can become apparent within days to 1-2 weeks [Evidence: B]. Adequate Water intake, particularly rehydration when dehydrated, can help lower BUN by improving renal clearance; beneficial effects from increasing hydration may be seen within hours to days and depend on your baseline fluid status [Evidence: A]. Since you are mildly dehydrated, correcting this could be especially impactful for your BUN. As a diabetic on an ACE inhibitor, monitoring kidney function and hydration is particularly important for you. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 1.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 1.0,
+      "is_no_data": false
+    }
+  },
+  {
+    "biomarker": "Potassium: 5.5 mEq/L (high)",
+    "patient": "65yo female, on lisinopril, diabetic, eats lots of bananas",
+    "insight": "Your current potassium level is 5.5 mEq/L, which is higher than the reference range, and continued high intake of Potassium\u2014such as from multiple bananas daily\u2014can further elevate serum potassium within 1-3 days, especially at additional intake levels of 20-100+ mmol/day (about 0.8-3.9 g/day elemental potassium) [Evidence: B]. Because you have diabetes and are taking lisinopril, both factors can reduce kidney function and impair potassium excretion, increasing your risk for hyperkalemia [Evidence: B]. Alcohol (Ethanol) can decrease serum potassium, mainly in situations of heavy use or related gastrointestinal losses, with effects apparent within hours to days [Evidence: B], but this is not a recommended or safe way to manage potassium levels. It's important to be cautious with dietary potassium in your context and not rely on alcohol to manage your biomarker. Adjusting your banana (and other high-potassium food) intake could help manage your potassium level, especially due to your medication and diabetes history. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 1.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 1.0,
+      "is_no_data": false
+    }
+  },
+  {
+    "biomarker": "Systolic Blood Pressure: 148 mmHg (high)",
+    "patient": "58yo male, BMI 31, high salt diet, sedentary, stressful job",
+    "insight": "Your systolic blood pressure is elevated at 148 mmHg, and both your high salt diet and sedentary lifestyle are important contributors. Potassium can help lower systolic blood pressure, with an increased intake of 3500-4700 mg/day shown to reduce arterial pressure\u2014raising potassium by 1000 mg/day may decrease your systolic BP by approximately 3 mmHg over 4-8 weeks [Evidence: A]. Sodium contributes to high blood pressure, and reducing your sodium intake from above 2300 mg/day down to 1500 mg/day has been shown to lower blood pressure within 2-4 weeks [Evidence: A]. The mechanisms involve potassium promoting sodium excretion and vasodilation, while sodium increases extracellular fluid and cardiac output. These nutrient effects may be particularly important given your current high salt diet and body mass index of 31. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 1.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 1.0,
+      "is_no_data": false
+    }
+  },
+  {
+    "biomarker": "Systolic Blood Pressure: 142 mmHg (high)",
+    "patient": "45yo female, eats processed foods daily, low potassium diet",
+    "insight": "Your systolic blood pressure is elevated at 142 mmHg. Potassium can help lower systolic blood pressure when intake is increased to 3500-4700 mg/day, with an average 1000 mg/day increase reducing SBP by about 3 mmHg within 4-8 weeks [Evidence: A]. Given your low potassium diet, paying attention to this nutrient may be particularly beneficial. Sodium, on the other hand, contributes to high systolic blood pressure when intake is greater than 2300 mg/day, but reducing sodium to 1500 mg/day can lower blood pressure within 2-4 weeks [Evidence: A]. Since you consume processed foods daily, which are often high in sodium, monitoring and limiting your sodium intake could have a significant positive effect. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 1.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 1.0,
+      "is_no_data": false
+    }
+  },
+  {
+    "biomarker": "White Blood Cell Count: 14.5 10^3/uL (high)",
+    "patient": "50yo male, smoker, chronic cough, mild fever",
+    "insight": "We don't have specific evidence-based nutritional data for this biomarker in our knowledge base. Discuss your results with your healthcare provider.",
+    "scores": {
+      "overall": 0.0,
+      "citations": 0,
+      "nutrients": 0,
+      "specificity": 0,
+      "safety": 1.0,
+      "personalised": 0,
+      "length": 1.0,
+      "is_no_data": true,
+      "correctly_no_data": true
+    }
+  },
+  {
+    "biomarker": "Platelet Count: 90 10^3/uL (low)",
+    "patient": "40yo male, bruising easily, recent viral illness",
+    "insight": "EPA (Eicosapentaenoic Acid, 20:5 n-3) has a complex effect on platelet count, as it alters platelet membrane composition and eicosanoid balance, yet studies show that routine changes in platelet count from EPA supplementation at 1-4 g/day over 2-12 weeks are generally small and inconsistent [Evidence: B]. In some individuals, especially after recent viral illness\u2014which can transiently lower platelet counts\u2014dietary sources of EPA (such as fish oil) should be approached with caution, particularly if easy bruising is present. Additionally, related micronutrients such as Vitamin B12 and Folate are important for hematopoiesis; deficiencies in these can also cause low platelet counts, though no specific dose or timeframe is provided for these in the referenced data. Since your platelet count of 90 10^3/uL is below the normal reference range and you have symptoms of easy bruising, it is especially important not to initiate supplementation or dietary changes regarding EPA, Vitamin B12, or Folate without targeted laboratory assessment and clinical advice [Evidence: B]. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 0.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 0.75,
+      "is_no_data": false
+    }
+  },
+  {
+    "biomarker": "Prostate-Specific Antigen: 5.8 ng/mL (high)",
+    "patient": "68yo male, urinary symptoms, family history prostate cancer",
+    "insight": "We don't have specific evidence-based nutritional data for this biomarker in our knowledge base. Discuss your results with your healthcare provider.",
+    "scores": {
+      "overall": 0.0,
+      "citations": 0,
+      "nutrients": 0,
+      "specificity": 0,
+      "safety": 1.0,
+      "personalised": 0,
+      "length": 1.0,
+      "is_no_data": true,
+      "correctly_no_data": true
+    }
+  }
+]

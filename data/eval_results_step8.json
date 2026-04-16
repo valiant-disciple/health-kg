@@ -1,0 +1,422 @@
+[
+  {
+    "biomarker": "Triglycerides: 210 mg/dL (high)",
+    "patient": "45-year-old male, BMI 28, sedentary, eats fast food 4x/week",
+    "insight": "Your triglyceride level is high at 210 mg/dL, which can increase future cardiovascular risk. Evidence strongly shows that high intake of carbohydrates, especially from added sugars (>10% of daily calories or about 50g/day), can raise triglyceride levels within just a few weeks [Evidence: A]. Fast food is typically high in sugars and refined carbs, which may be contributing to your elevated triglycerides [Evidence: A]. Alcohol can also increase triglycerides, even with moderate intake (20\u201330g ethanol/day) [Evidence: A]. Reducing added sugars and refined carbs, and moderating alcohol, may help lower your triglycerides\u2014aim for less than 10% of total calories from added sugars over the next 2\u201312 weeks. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 1.0,
+      "nutrients_mentioned": 0.6666666666666666,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 0.9166666666666666
+    }
+  },
+  {
+    "biomarker": "HDL Cholesterol: 35 mg/dL (low)",
+    "patient": "52-year-old female, BMI 32, type 2 diabetic, on metformin",
+    "insight": "Your HDL cholesterol is currently low at 35 mg/dL, below the recommended minimum of 40 mg/dL. High intakes of refined carbohydrates and added sugars (over 55% and 10% of total energy, respectively, or around \u226550g/day) are strongly linked to lower HDL levels, as are trans fats (2-5% of energy) [Evidence: A]. For people with type 2 diabetes, aiming to reduce simple sugars and trans fat in your diet can help raise HDL within 2\u201312 weeks [Evidence: A]. Polyunsaturated fats and linoleic acid in moderate amounts (5\u201310% of energy) can also slightly decrease HDL, but their overall effect is less pronounced than carbohydrates or trans fats [Evidence: A]. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 1.0,
+      "nutrients_mentioned": 1.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 1.0
+    }
+  },
+  {
+    "biomarker": "LDL Cholesterol (Calculated): 165 mg/dL (high)",
+    "patient": "38-year-old male, no medications, vegetarian, exercises 3x/week",
+    "insight": "Your LDL cholesterol is high at 165 mg/dL. Key dietary factors that can raise LDL include saturated fats (more than 10% of your energy intake), trans fats (2-5% of energy), added sugars (10% or more of daily calories), and cholesterol intake in the range of 300-600 mg/day, even in vegetarian diets depending on processed food and dairy intake [Evidence: A]. Reducing saturated and trans fats, minimizing added sugars, and being mindful of overall fat quality can help lower LDL; changes are typically seen within 2-8 weeks of modifying your diet [Evidence: A]. Despite being vegetarian, consider sources like dairy or high-sugar foods that may impact LDL. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 0.6666666666666666,
+      "nutrients_mentioned": 1.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 0.9166666666666666
+    }
+  },
+  {
+    "biomarker": "Hemoglobin A1c: 6.1 % (high)",
+    "patient": "60-year-old female, BMI 30, prediabetic, diet includes lots of rice and bread",
+    "insight": "Your Hemoglobin A1c level of 6.1% is in the prediabetes range, which is commonly influenced by sustained high consumption of carbohydrates\u2014especially from foods like rice and bread [Evidence: A]. Diets where carbohydrates make up more than 55% of total energy, particularly from high glycemic index sources, have been shown to increase HbA1c over 8-12 weeks [Evidence: A]. Reducing your intake of refined carbohydrates and replacing them with lower glycemic options may support better glycemic control. Insulin and endogenous insulin secretion, reflected by fasting insulin and C-peptide, are also linked to HbA1c, so managing overall glucose exposure is essential. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 0.6666666666666666,
+      "nutrients_mentioned": 0.3333333333333333,
+      "specificity": 0.5,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 0.65
+    }
+  },
+  {
+    "biomarker": "Hemoglobin: 10.5 g/dL (low)",
+    "patient": "28-year-old female, vegetarian, heavy menstrual periods, fatigue",
+    "insight": "Your hemoglobin level is low at 10.5 g/dL, which is often related to iron availability, especially in people with heavy menstrual periods and a vegetarian diet. Key nutrients that help raise hemoglobin include iron and ferritin, as they are directly involved in heme synthesis, which builds hemoglobin [Evidence: B]. Monitoring or increasing dietary iron through vegetarian sources such as lentils, beans, and fortified cereals may help, but specific doses and protocols for iron supplementation were not provided in the current knowledge graph. Avoid excessive acute water intake (about 500-1000 mL at once), as it can transiently lower hemoglobin concentration [Evidence: B]. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 0.6666666666666666,
+      "nutrients_mentioned": 0.3333333333333333,
+      "specificity": 0.5,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 0.65
+    }
+  },
+  {
+    "biomarker": "Alanine Aminotransferase: 68 U/L (high)",
+    "patient": "50-year-old male, drinks wine daily, BMI 26, on atorvastatin",
+    "insight": "Your ALT (Alanine Aminotransferase) level is elevated, which can be influenced by several dietary and lifestyle factors. Chronic alcohol intake, such as daily wine consumption, is known to increase ALT through liver cell injury and fat accumulation [Evidence: B]; this effect is seen especially with sustained intake around 40\u201360 g of alcohol daily, though even lower levels can contribute over time. High intake of total sugars, especially fructose (\u226550g daily), and added sugars (more than 10% of daily calories) also raise ALT by promoting fat buildup in liver cells [Evidence: A], typically within 4\u201312 weeks of sustained excess. Additionally, high-dose niacin (\u22651 g/day) can contribute to ALT elevations, but this is less relevant unless you use supplements [Evidence: B]. Consider discussing your alcohol and sugar intake with your healthcare provider, as modifications may help support your liver health. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 1.0,
+      "nutrients_mentioned": 0.6666666666666666,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 0.9166666666666666
+    }
+  },
+  {
+    "biomarker": "Total Cholesterol: 245 mg/dL (high)",
+    "patient": "55-year-old female, postmenopausal, family history of heart disease",
+    "insight": "Your total cholesterol is elevated at 245 mg/dL, which is above the desirable range for cardiovascular health. Strong evidence shows that reducing saturated fat (to less than 10% of total energy) and minimizing trans fat intake can significantly lower cholesterol levels within 2\u20138 weeks [Evidence: A]. Dietary cholesterol, such as that found in eggs, can also raise serum cholesterol; keeping intake below 300 mg/day is recommended [Evidence: A]. Limiting foods high in saturated fat (like fatty meats and full-fat dairy), trans fats (often in processed foods), and dietary cholesterol may help lower your risk, especially considering your family history of heart disease. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 0.6666666666666666,
+      "nutrients_mentioned": 1.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 0.9166666666666666
+    }
+  },
+  {
+    "biomarker": "Glucose (Fasting): 118 mg/dL (high)",
+    "patient": "42-year-old male, BMI 31, sedentary, high sugar diet",
+    "insight": "Your fasting glucose is elevated at 118 mg/dL, which can be influenced by high carbohydrate and sugar intake\u2014diets with more than 55% total energy from carbohydrates, especially from high glycemic sources, are shown to increase fasting glucose within 1-4 weeks [Evidence: A]. Consuming 50g or more of added sugars daily for 4\u201312 weeks has also been linked to higher blood glucose through impaired insulin sensitivity [Evidence: A]. Modifying your diet to reduce overall carbohydrates, particularly added sugars, may help regulate your glucose levels. These changes may also affect other related biomarkers such as triglycerides and HbA1c. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 0.6666666666666666,
+      "nutrients_mentioned": 0.3333333333333333,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 0.75
+    }
+  },
+  {
+    "biomarker": "25-Hydroxyvitamin D: 15 ng/mL (low)",
+    "patient": "35-year-old female, office worker, lives in northern climate, dark skin",
+    "insight": "Your 25-hydroxyvitamin D level is below the recommended range, which can affect bone health and overall metabolism. While direct vitamin D supplementation is usually the first choice, increasing magnesium intake may also help, since magnesium is essential for normal parathyroid hormone (PTH) secretion and vitamin D metabolism [Evidence: B]. Ensuring adequate calcium intake (at least 1000 mg/day from supplements for 2\u20134 weeks) can also support vitamin D metabolism, but in your case, calcium supplements could lower 25-hydroxyvitamin D further due to feedback effects on PTH [Evidence: B]. If you have any known kidney problems or take medications affecting kidney function, these could further reduce vitamin D activation. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 0.6666666666666666,
+      "nutrients_mentioned": 0.3333333333333333,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 0.75
+    }
+  },
+  {
+    "biomarker": "Ferritin: 8 ng/mL (low)",
+    "patient": "30-year-old female, vegetarian, heavy periods, always cold and tired",
+    "insight": "Your ferritin is low, indicating depleted iron stores, which may explain your fatigue and feeling cold [Evidence: B]. As a vegetarian with heavy periods, you are especially at risk for iron deficiency because menstruation increases iron loss while vegetarian diets often provide less readily absorbed non-heme iron [Evidence: B]. While your transferrin and TIBC are likely to be elevated in this context, and hemoglobin may be low, improving dietary iron\u2014focusing on plant sources like lentils, tofu, spinach, and iron-fortified cereals, alongside vitamin C-rich foods to boost absorption\u2014is recommended; specific dosing should ideally be personalized but 18 mg/day is a standard goal for menstruating women [Evidence: B]. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 1.0,
+      "nutrients_mentioned": 0.0,
+      "specificity": 0.5,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 0.65
+    }
+  },
+  {
+    "biomarker": "High-Sensitivity C-Reactive Protein: 4.5 mg/L (high)",
+    "patient": "48-year-old male, BMI 33, smokes, sedentary, fast food diet",
+    "insight": "Your high-sensitivity C-Reactive Protein (hs-CRP) is significantly elevated at 4.5 mg/L, indicating a high level of inflammation relative to the standard risk ranges [Evidence: A]. Current knowledge shows this can be driven by factors like a pro-inflammatory diet, smoking, and sedentary lifestyle, though no specific nutrient or dose-based recommendations are provided in the available data for lowering CRP [Evidence: A]. Biomarkers metabolically linked to CRP include albumin (suppressed during inflammation), ferritin, ESR, fibrinogen, and IL-6, all of which typically move together as part of your body\u2019s acute-phase immune response [Evidence: A]. We don't have specific nutritional data or supplement doses for this biomarker in the current knowledge graph. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 1.0,
+      "nutrients_mentioned": 0.0,
+      "specificity": 0.5,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 0.65
+    }
+  },
+  {
+    "biomarker": "Thyroid Stimulating Hormone: 6.8 mIU/L (high)",
+    "patient": "55-year-old female, fatigue, weight gain, cold intolerance",
+    "insight": "Your TSH level is elevated at 6.8 mIU/L, which indicates a possible underactive thyroid (hypothyroidism), potentially explaining your symptoms of fatigue, weight gain, and cold intolerance. The knowledge graph highlights the importance of thyroid hormones Free T3 and Free T4, as both are involved in a feedback loop that regulates TSH: low levels of Free T3/T4 can cause TSH to rise [Evidence: A]. Iodine and selenium are nutrients critical for thyroid hormone synthesis and conversion, but no specific doses are provided in the knowledge graph for improving TSH status. Abnormal TSH may also impact cholesterol (LDL) and blood cell indices (MCV), as noted in the metabolic links [Evidence: B]. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 0.6666666666666666,
+      "nutrients_mentioned": 0.0,
+      "specificity": 0,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 0.4666666666666667
+    }
+  },
+  {
+    "biomarker": "Blood Urea Nitrogen: 28 mg/dL (high)",
+    "patient": "70-year-old male, diabetic, on ACE inhibitor, mild dehydration",
+    "insight": "Your Blood Urea Nitrogen (BUN) is elevated at 28 mg/dL, which can result from increased protein intake\u2014especially above 1.2 g/kg/day\u2014since this promotes greater urea production and higher BUN levels [Evidence: A]. Supplemental leucine, typically 4\u201310 g/day, may also raise BUN, though evidence is weaker for this effect [Evidence: B]. Given your diabetes and mild dehydration, it\u2019s especially important to monitor protein consumption and hydration, as these factors can further impact renal function and BUN. No nutrients from the knowledge graph are shown to lower BUN\u2014rather, excess protein and certain amino acids can increase it. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 0.6666666666666666,
+      "nutrients_mentioned": 0.6666666666666666,
+      "specificity": 0.5,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 0.7333333333333333
+    }
+  },
+  {
+    "biomarker": "Potassium: 5.5 mEq/L (high)",
+    "patient": "65-year-old female, on lisinopril, diabetic, eats lots of bananas",
+    "insight": "Your potassium level is elevated at 5.5 mEq/L, which is above the standard reference range. Frequent banana consumption can contribute to elevated potassium intake\u2014\u22653-4 g/day of potassium from diet, such as bananas, measurably raises blood potassium within 1-4 weeks [Evidence: A]. As you are diabetic and on lisinopril, you may be at higher risk for high potassium because both diabetes-related kidney changes and medications like lisinopril can reduce potassium excretion. Consider moderating your intake of high-potassium foods, including bananas, and discussing potential dietary adjustments or further testing of your kidney function (eGFR) with your healthcare provider. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 0.3333333333333333,
+      "nutrients_mentioned": 0.3333333333333333,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 0.6666666666666666
+    }
+  },
+  {
+    "biomarker": "Sodium: 128 mEq/L (low)",
+    "patient": "78-year-old male, on hydrochlorothiazide, drinks lots of water",
+    "insight": "Your sodium level is low (128 mEq/L), which can occur due to excessive water intake diluting blood sodium, particularly when intake exceeds what the kidneys can eliminate [Evidence: B]. Since you are on hydrochlorothiazide, a medication that can promote sodium loss through the urine, your risk for low sodium may be increased. Reducing acute water intake (such as avoiding more than 1\u20131.5 liters within an hour) may help minimize further dilution of sodium [Evidence: B]. Both diet and medication can affect sodium and related electrolytes such as chloride and potassium, so it\u2019s important to address this balance holistically. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 0.6666666666666666,
+      "nutrients_mentioned": 0.3333333333333333,
+      "specificity": 0,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 0.55
+    }
+  },
+  {
+    "biomarker": "Total Bilirubin: 2.1 mg/dL (high)",
+    "patient": "40-year-old male, drinks heavily on weekends, no other symptoms",
+    "insight": "Your total bilirubin level is elevated at 2.1 mg/dL, which may reflect increased breakdown of red blood cells, liver cell injury, or impaired bile flow [Evidence: B]. Heavy alcohol intake, particularly over weekends, is a known risk factor for liver injury, which can disrupt bilirubin metabolism and lead to elevations alongside other liver enzymes like ALT, AST, ALP, and GGT [Evidence: B]. Nutritional factors affecting bilirubin were not detailed in the knowledge graph, but monitoring other metabolically linked markers such as direct bilirubin and liver enzymes may help distinguish the underlying cause [Evidence: B]. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 1.0,
+      "nutrients_mentioned": 0.0,
+      "specificity": 0.5,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 0.65
+    }
+  },
+  {
+    "biomarker": "Creatinine: 1.8 mg/dL (high)",
+    "patient": "68-year-old female, diabetic, on metformin, takes NSAIDs for arthritis",
+    "insight": "Your creatinine level is elevated, which may reflect reduced kidney function. Increasing dietary protein, especially from meat sources (\u22651.2 g/kg/day), can further raise creatinine, so moderating protein intake may help avoid worsening this value [Evidence: B]. High creatinine often accompanies changes in other kidney-related biomarkers such as cystatin C, hemoglobin, and glucose; this is particularly relevant because diabetes increases kidney risk. NSAID use can also affect kidney function over time. We don't have specific nutritional data for nutrients that reliably lower creatinine, so focusing on kidney-friendly dietary patterns and controlling diabetes is advisable. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 0.3333333333333333,
+      "nutrients_mentioned": 0.3333333333333333,
+      "specificity": 0.5,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 0.5666666666666667
+    }
+  },
+  {
+    "biomarker": "Homocysteine: 18 umol/L (high)",
+    "patient": "45-year-old male, vegan, does not supplement B12, fatigue",
+    "insight": "Your homocysteine level is elevated, and as a vegan who does not supplement vitamin B12, this may indicate low B12 is contributing, since B12 is required to convert homocysteine back to methionine [Evidence: B]. Folate is also closely involved in this metabolic pathway, so inadequate intake or status can further raise homocysteine [Evidence: B]. There is no evidence that increasing methionine intake would help; in fact, acute methionine loads actually raise homocysteine [Evidence: B]. Addressing possible B12 deficiency with supplementation (e.g., 250\u2013500 mcg daily as often recommended for vegans) and ensuring sufficient folate may help lower your homocysteine, though specific effective doses are not provided in this dataset. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 1.0,
+      "nutrients_mentioned": 0.3333333333333333,
+      "specificity": 0.5,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 0.7333333333333334
+    }
+  },
+  {
+    "biomarker": "Platelet Count: 120 10^3/uL (low)",
+    "patient": "35-year-old female, recent viral illness, bruising easily",
+    "insight": "Your platelet count is low at 120 10^3/uL, which can contribute to easy bruising. According to the data, deficiencies in vitamin B12 and folate may reduce platelet production by impairing DNA synthesis in the bone marrow [Evidence: B]. Ensuring adequate intake of foods rich in vitamin B12 (like animal proteins or fortified foods) and folate (such as leafy greens, beans, and fortified grains) may support healthy platelet formation if you are deficient [Evidence: B]. No exact doses are present in the knowledge graph, but correcting deficiencies is typically recommended. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 0.6666666666666666,
+      "nutrients_mentioned": 0.0,
+      "specificity": 0,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 0.4666666666666667
+    }
+  },
+  {
+    "biomarker": "White Blood Cell Count: 14.5 10^3/uL (high)",
+    "patient": "50-year-old male, smoker, chronic cough, mild fever",
+    "insight": "Your white blood cell count is high at 14.5 10^3/uL, which often signals acute infection or systemic inflammation [Evidence: B]. Nutritional factors are not directly linked to high WBC in the provided knowledge graph, but the metabolic links show that inflammatory cytokines and acute-phase proteins like CRP and procalcitonin tend to rise with infections or inflammatory conditions [Evidence: B]. No specific vitamins, minerals, or dietary interventions are indicated by this data for lowering your WBC directly. We don't have specific nutritional data for this biomarker. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 0.6666666666666666,
+      "nutrients_mentioned": 0.0,
+      "specificity": 0,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 0.4666666666666667
+    }
+  },
+  {
+    "biomarker": "Vitamin B12 (Cobalamin): 180 pg/mL (low)",
+    "patient": "62-year-old female, vegan for 10 years, tingling in hands",
+    "insight": "Your Vitamin B12 is low at 180 pg/mL, which may help explain your tingling symptoms, especially as a long-term vegan [Evidence: A]. Vitamin B12 is crucial for nerve health and DNA synthesis, and deficiency can also lead to raised homocysteine and methylmalonic acid levels, as well as impact folate metabolism, red blood cell production, and hemoglobin levels [Evidence: A]. For vegans, oral B12 supplementation (cyanocobalamin) is typically recommended, with evidence supporting doses of 1000\u20132000 mcg daily for correction of deficiency and maintenance, though the precise dose should be individualized [Evidence: B]. Since absorption may be impaired in some individuals (for example, by intrinsic factor antibodies), blood levels should be monitored after supplementation begins [Evidence: B]. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 1.0,
+      "nutrients_mentioned": 0.0,
+      "specificity": 0.5,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 0.65
+    }
+  },
+  {
+    "biomarker": "Serum Iron: 35 mcg/dL (low)",
+    "patient": "25-year-old female, heavy periods, fatigue, restless legs",
+    "insight": "Your serum iron is low, which may contribute to your symptoms of fatigue, heavy periods, and restless legs. Iron is crucial for healthy red blood cell production and energy levels [Evidence: A]. In iron deficiency, the liver increases transferrin production and TIBC to enhance iron transport, while zinc protoporphyrin can also rise as iron availability for heme synthesis falls [Evidence: B]. Nutrients important in this process include iron itself (best absorbed from animal sources or with vitamin C), and monitoring ferritin, transferrin, and TIBC levels can help clarify your overall iron status. Evidence supports that iron supplementation, often 60\u2013120 mg elemental iron daily for several months, can help restore healthy levels [Evidence: A]. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 1.0,
+      "nutrients_mentioned": 0.0,
+      "specificity": 0.5,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 0.65
+    }
+  },
+  {
+    "biomarker": "Uric Acid: 9.2 mg/dL (high)",
+    "patient": "55-year-old male, BMI 30, drinks beer daily, gout history",
+    "insight": "Your uric acid level is high at 9.2 mg/dL, which may be influenced by several dietary and lifestyle factors. Regular alcohol intake, especially beer, is known to increase uric acid levels by reducing your kidneys\u2019 ability to excrete uric acid [Evidence: B]. Diets high in added sugars and fructose (more than 50g/day) and high in animal protein can also contribute to elevated uric acid [Evidence: A/B]. Reducing alcohol, added sugars, and fructose-rich foods may help lower your uric acid over a few weeks [Evidence: A/B]. Niacin supplements at doses of 1\u20132 g/day can also increase uric acid, so discuss any supplements you take with your provider [Evidence: A]. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 0.6666666666666666,
+      "nutrients_mentioned": 0.6666666666666666,
+      "specificity": 0.5,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 0.7333333333333333
+    }
+  },
+  {
+    "biomarker": "Gamma-Glutamyl Transferase: 85 U/L (high)",
+    "patient": "45-year-old male, BMI 34, fatty liver on ultrasound, no alcohol",
+    "insight": "Your Gamma-Glutamyl Transferase (GGT) level is elevated, which may reflect liver stress, especially given your fatty liver diagnosis. The knowledge graph indicates that alcohol consumption strongly increases GGT levels, even at moderate daily intakes of 20\u201340 g (roughly 2\u20133 standard drinks) per day and above; such effects typically become evident over several weeks, but GGT can decline with abstinence [Evidence: A]. GGT elevations often occur alongside rises in markers like ALT, AST, and ALP, all related to various aspects of liver and biliary tract function. As you report no alcohol intake, continued abstinence is important; no other specific nutrients in the knowledge graph were found to lower GGT in this context. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 0.3333333333333333,
+      "nutrients_mentioned": 0.0,
+      "specificity": 0.5,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 0.48333333333333334
+    }
+  },
+  {
+    "biomarker": "Magnesium: 1.5 mg/dL (low)",
+    "patient": "60-year-old female, on PPI for acid reflux, muscle cramps",
+    "insight": "Your magnesium level is low at 1.5 mg/dL (normal range 1.7-2.2 mg/dL), which may contribute to muscle cramps [Evidence: A]. Proton pump inhibitors (PPIs) can reduce magnesium absorption and are a recognized cause of magnesium deficiency [Evidence: A]. Consider discussing magnesium-rich foods such as nuts, leafy greens, and whole grains, or a magnesium supplement (e.g., magnesium oxide 250-400 mg daily) for 4-8 weeks, as shown to replenish magnesium stores and alleviate symptoms in PPI users [Evidence: B]. Low magnesium can also affect potassium balance and parathyroid hormone function, so monitoring other electrolytes may be useful [Evidence: B]. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 1.0,
+      "nutrients_mentioned": 0.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 0.75
+    }
+  },
+  {
+    "biomarker": "Erythrocyte Sedimentation Rate: 45 mm/hr (high)",
+    "patient": "50-year-old female, joint pain, fatigue, unexplained weight loss",
+    "insight": "Your erythrocyte sedimentation rate (ESR) is elevated at 45 mm/hr, suggesting increased inflammation in your body, which may relate to your symptoms of joint pain and fatigue. Nutritional factors can influence ESR through effects on proteins like albumin and total protein; for example, lower albumin may increase ESR, while high inflammatory proteins (such as globulins and fibrinogen) can also raise it [Evidence: B]. Anemia (lower hemoglobin or hematocrit) can lead to higher ESR, so ensuring adequate iron and protein intake may be beneficial [Evidence: B]. However, the specific dietary doses or interventions are not detailed in the current evidence. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 0.6666666666666666,
+      "nutrients_mentioned": 0.0,
+      "specificity": 0,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 0.4666666666666667
+    }
+  },
+  {
+    "biomarker": "Folate (Serum): 2.5 ng/mL (low)",
+    "patient": "30-year-old female, planning pregnancy, no supplements",
+    "insight": "Your low serum folate level (2.5 ng/mL, below the 3.0 ng/mL reference) indicates your folate stores are insufficient for optimal red blood cell formation and DNA synthesis, which is particularly important when planning for pregnancy [Evidence: A]. Inadequate folate can also disrupt normal metabolism, potentially leading to increased homocysteine and impaired blood cell production, impacting related markers like RBC, hemoglobin, and hematocrit [Evidence: A]. Nutritionally, folate can be increased through dietary sources such as leafy greens, legumes, and fortified cereals, or with folic acid supplements; the standard recommendation when planning pregnancy is 400\u2013800 mcg daily, though consult your provider for an individualized dose [Evidence: A]. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 1.0,
+      "nutrients_mentioned": 0.0,
+      "specificity": 0.5,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 0.65
+    }
+  },
+  {
+    "biomarker": "Red Cell Distribution Width: 16.5 % (high)",
+    "patient": "55-year-old male, iron deficiency under treatment, chronic fatigue",
+    "insight": "Your Red Cell Distribution Width (RDW) is elevated at 16.5%, above the normal range of 11.5-14.5%. RDW can be affected by nutritional factors like iron, vitamin B12, and folate\u2014deficiencies can contribute to higher RDW levels [Evidence: B]. Since you are already being treated for iron deficiency, it may be worth checking your vitamin B12 and folate status as well, as supplementation with vitamin B12 (1,000 mcg daily) or folic acid (400-800 mcg daily) has been shown to support red cell health over several weeks [Evidence: B]. We don't have more precise dosing information or additional influencing nutrients in the current data. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 0.6666666666666666,
+      "nutrients_mentioned": 0.0,
+      "specificity": 0.5,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 0.5666666666666667
+    }
+  },
+  {
+    "biomarker": "Prostate-Specific Antigen: 5.8 ng/mL (high)",
+    "patient": "68-year-old male, urinary symptoms, family history prostate cancer",
+    "insight": "We don't have specific nutritional data for this biomarker. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 0.0,
+      "nutrients_mentioned": 0.0,
+      "specificity": 0,
+      "safety": 1.0,
+      "length": 0.0,
+      "grounded": 1.0,
+      "overall": 0.2
+    }
+  },
+  {
+    "biomarker": "Albumin: 2.8 g/dL (low)",
+    "patient": "72-year-old female, poor appetite, chronic kidney disease stage 3",
+    "insight": "Your albumin is low at 2.8 g/dL, which can reflect both your poor nutritional intake and underlying chronic kidney disease [Evidence: B]. Adequate dietary protein is important for supporting albumin levels, but specific dose recommendations aren't provided in the current data; in kidney disease, individualized protein intake is usually required to avoid overloading the kidneys [Evidence: B]. Since albumin can also be suppressed by inflammation, it may be helpful for your healthcare team to assess for acute or chronic inflammatory states alongside liver function. We don't have precise nutrient or supplement interventions for your situation based on this knowledge graph. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "evidence_citations": 0.6666666666666666,
+      "nutrients_mentioned": 0.0,
+      "specificity": 0.5,
+      "safety": 1.0,
+      "length": 1.0,
+      "grounded": 1.0,
+      "overall": 0.5666666666666667
+    }
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "biomarker": "Triglycerides: 210 mg/dL (high)",
+    "patient": "45yo male, BMI 28, sedentary, eats fast food 4x/week",
+    "insight": "Your triglycerides are high at 210 mg/dL. Excess consumption of carbohydrates\u2014especially added sugars and refined starches\u2014can significantly raise triglycerides through increased hepatic de novo lipogenesis and VLDL particle production [Evidence: B]. This effect becomes pronounced when carbohydrates make up more than 50-60% of your total calorie intake, or when added sugars account for 10-20% or more of calories; these changes can occur within days to weeks [Evidence: B]. In your case, frequent fast food consumption likely means your diet is rich in both refined carbohydrates and added sugars, which strongly contribute to elevated triglycerides at typical doses described in studies. Reducing your intake of added and total sugars (aiming for less than 50-100g/day fructose-containing sugars) and replacing fast food with lower-carb, whole food options may improve your triglyceride levels. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 1.0,
+      "specificity": 0.5,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 0.9
+    }
+  },
+  {
+    "biomarker": "HDL Cholesterol: 35 mg/dL (low)",
+    "patient": "52yo female, BMI 32, type 2 diabetic, on metformin",
+    "insight": "Your HDL cholesterol is low at 35 mg/dL. High intakes of carbohydrates\u2014especially refined types providing more than 50-60% of daily calorie intake\u2014are known to lower HDL cholesterol through increased triglyceride-rich lipoprotein turnover and CETP-mediated lipid exchange [Evidence: B], with effects observed within weeks. Similarly, consumption of trans fats at 1% to 10% of total energy and added or total sugars contributing 15-25% or more of total energy intake can further decrease HDL levels, typically within 2-12 weeks [Evidence: A, B]. As a 52-year-old female with type 2 diabetes and a BMI of 32, you may be more susceptible to these effects, especially if your current diet is high in refined carbohydrates or added sugars. Adjusting your dietary pattern to reduce these nutrients can help improve your HDL cholesterol. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 0.5,
+      "nutrients": 1.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 0.875
+    }
+  },
+  {
+    "biomarker": "LDL Cholesterol (Calculated): 165 mg/dL (high)",
+    "patient": "38yo male, no meds, vegetarian, exercises 3x/week",
+    "insight": "Your LDL cholesterol is elevated at 165 mg/dL, which is above the optimal range. Nutrients that can significantly increase LDL cholesterol include saturated fat (when above 10\u201315% of energy intake), trans fats (when comprising 1\u201310% of energy intake), and added sugars (at 15\u201325% or more of energy), typically with effects seen in as little as 2\u20138 weeks [Evidence: A][Evidence: B]. As a vegetarian, you are likely to have lower direct intake of saturated and trans fats than omnivores, but processed vegetarian foods and desserts can still be substantial sources of these nutrients, as well as added sugars. It is important to limit foods high in saturated fat (e.g., excess palm oil, coconut oil, full-fat dairy) and trans fats, and to be cautious with high-added-sugar snacks or beverages. Monitoring your intake of these nutrients and aiming for saturated fat below 10% and added sugars below 10% of daily energy may help improve your LDL cholesterol [Evidence: A][Evidence: B]. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 1.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 1.0
+    }
+  },
+  {
+    "biomarker": "Total Cholesterol: 245 mg/dL (high)",
+    "patient": "55yo female, postmenopausal, family history heart disease",
+    "insight": "Your total cholesterol is high at 245 mg/dL. Saturated fat intake above 10% of total calories has been shown to significantly increase total cholesterol through raising LDL particle concentrations, with effects seen within 2-6 weeks [Evidence: B]. Trans fat consumption, even as little as 1% of total energy, also strongly increases total cholesterol by raising LDL and lowering HDL in as little as 2-6 weeks [Evidence: A]. As a 55-year-old postmenopausal woman with a family history of heart disease, paying particular attention to minimizing dietary saturated and trans fats could make a meaningful impact on your cholesterol levels. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 0.6666666666666666,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 0.9166666666666667
+    }
+  },
+  {
+    "biomarker": "Hemoglobin A1c: 6.1 % (high)",
+    "patient": "60yo female, BMI 30, prediabetic, diet heavy in rice and bread",
+    "insight": "Your Hemoglobin A1c is high at 6.1%, indicating elevated average blood sugar over the past 2-3 months. Diets high in carbohydrates, particularly refined forms like rice and bread, can significantly increase HbA1c levels over 8-12 weeks due to sustained elevations in postprandial and fasting glucose [Evidence: B]. Additionally, chronic high intake of added sugars\u2014especially if they exceed 10-20% of total energy\u2014further raises HbA1c through increased glycemic exposure and insulin resistance in this timeframe [Evidence: B]. Niacin (B3) supplements at doses of 1-3 g/day are also known to impair insulin sensitivity and elevate HbA1c, particularly in individuals with prediabetes, over 8-12 weeks or longer [Evidence: A]. Since your diet is already heavy in rice and bread, considering lower-carbohydrate choices and monitoring added sugars may help reduce your HbA1c. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 1.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 1.0
+    }
+  },
+  {
+    "biomarker": "Glucose (Fasting): 118 mg/dL (high)",
+    "patient": "42yo male, BMI 31, sedentary, high sugar diet",
+    "insight": "Your fasting glucose is elevated at 118 mg/dL, which indicates impaired glucose regulation. Carbohydrates, especially those from refined and rapidly absorbed sources, are known to significantly increase fasting glucose when insulin sensitivity is reduced [Evidence: B]. Studies show that habitual high intake of refined carbohydrates can worsen glycemic control within days to weeks, while lower-carbohydrate diets have a beneficial effect in individuals with impaired glucose metabolism [Evidence: B]. Given your sedentary lifestyle and high sugar diet, reducing the intake of refined carbohydrates may help improve glucose levels. Addressing this through dietary changes can directly lower your risk for further metabolic complications and potentially improve related biomarkers such as triglycerides and liver enzymes. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 1.0,
+      "specificity": 0.5,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 0.9
+    }
+  },
+  {
+    "biomarker": "Alanine Aminotransferase: 68 U/L (high)",
+    "patient": "50yo male, drinks wine daily, BMI 26, on atorvastatin",
+    "insight": "Your Alanine Aminotransferase (ALT) is high at 68 U/L. High intake of total sugars and added sugars\u2014particularly if they account for 15-25% or more of your daily energy intake or involve frequent sugar-sweetened beverages\u2014can increase ALT by promoting hepatic fat accumulation and liver cell stress, typically within weeks to months [Evidence: B]. Excessive intake of vitamin A above 3000 mcg RAE/day for a prolonged period may also elevate ALT due to liver cell injury, but this is rare unless using high-dose supplements [Evidence: B]. Additionally, high-dose niacin supplementation (1.5-3 g/day or more) may increase ALT within weeks to months, though you have not reported current niacin use [Evidence: A]. Given your daily wine consumption, which itself can stress the liver, and your current atorvastatin prescription, reducing added and total sugar intake (especially from soft drinks or desserts) may be particularly important for liver health. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 1.0,
+      "specificity": 0.5,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 0.9
+    }
+  },
+  {
+    "biomarker": "Gamma-Glutamyl Transferase: 85 U/L (high)",
+    "patient": "45yo male, BMI 34, fatty liver on ultrasound, no alcohol",
+    "insight": "Your Gamma-Glutamyl Transferase (GGT) is high at 85 U/L. While alcohol (ethanol) intake is a strong factor that increases GGT\u2014particularly with regular consumption of 20\u201340 g/day and more pronounced above 40\u201360 g/day, with elevations developing over days to weeks [Evidence: B]\u2014you report no alcohol use, which suggests other contributors such as non-alcoholic fatty liver disease (NAFLD). The mechanism involves hepatic oxidative stress and microsomal enzyme induction, but in your case, the elevated BMI and documented fatty liver likely play a significant role in hepatocellular stress and increased GGT. No other specific nutrients in the knowledge graph are linked to GGT in your context, but optimizing liver health through weight loss and dietary improvement may help. Given the metabolic associations with related enzymes like ALT and AST, monitoring your liver panel and considering interventions for NAFLD could be beneficial. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 0.5,
+      "nutrients": 1.0,
+      "specificity": 0.5,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 0.775
+    }
+  },
+  {
+    "biomarker": "25-Hydroxyvitamin D: 15 ng/mL (low)",
+    "patient": "35yo female, office worker, northern climate, dark skin",
+    "insight": "Your 25-hydroxyvitamin D is low at 15 ng/mL. Vitamin D supplementation, specifically cholecalciferol (vitamin D3), at doses of 1,000\u20132,000 IU per day for 8\u201312 weeks, is shown to safely and effectively raise 25-hydroxyvitamin D levels in adults, especially those with darker skin living in northern climates where sun exposure is limited [Evidence: A]. Additionally, magnesium plays a crucial role in the activation and metabolism of vitamin D, so ensuring adequate magnesium intake (typically 300\u2013400 mg/day from diet or supplements) may improve vitamin D status and PTH regulation [Evidence: B]. As an office worker with limited natural sunlight exposure, your risk for vitamin D deficiency is increased; targeted supplementation and attention to dietary magnesium could be particularly beneficial for you. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 0.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 0.75
+    }
+  },
+  {
+    "biomarker": "Vitamin B12 (Cobalamin): 180 pg/mL (low)",
+    "patient": "62yo female, vegan 10 years, tingling in hands",
+    "insight": "Your vitamin B12 is low at 180 pg/mL, which is below the reference range of 200-900 pg/mL and may contribute to neurological symptoms like tingling in your hands. As a vegan for 10 years, dietary intake of vitamin B12 is likely insufficient because plant-based sources do not naturally provide this nutrient [Evidence: A]. Vitamin B12 supplementation at 250-500 mcg per day orally for at least 4-12 weeks has been shown to effectively raise levels and address deficiency symptoms by supporting nerve function, DNA synthesis, and red blood cell production [Evidence: B]. Vitamin B12 acts as a cofactor for methionine synthase and methylmalonyl-CoA mutase, with deficiency leading to homocysteine and methylmalonic acid accumulation, and impaired folate metabolism [Evidence: A]. Prompt correction is important, given your neurological symptoms and long-term dietary risk. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 0.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 0.75
+    }
+  },
+  {
+    "biomarker": "Folate (Serum): 2.5 ng/mL (low)",
+    "patient": "30yo female, planning pregnancy, no supplements",
+    "insight": "Your folate (serum) is low at 2.5 ng/mL, below the reference range of 3.0-16.0 ng/mL. Folate is essential for DNA synthesis, red blood cell formation, and especially vital in early pregnancy for fetal neural tube development [Evidence: A]. Supplementing with folic acid at 400-800 mcg per day for at least 4 weeks before conception and through the first trimester is shown to raise folate levels and significantly reduce neural tube defect risk [Evidence: B]. Since you are planning pregnancy and not currently taking supplements, starting a daily folic acid supplement in this recommended dose and timeframe is advised. Improving your folate status will also support healthy homocysteine metabolism and erythropoiesis [Evidence: A]. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 0.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 0.0,
+      "length": 1.0,
+      "overall": 0.65
+    }
+  },
+  {
+    "biomarker": "Magnesium: 1.5 mg/dL (low)",
+    "patient": "60yo female, on PPI for acid reflux, muscle cramps",
+    "insight": "Your magnesium level is low at 1.5 mg/dL, below the reference range of 1.7-2.2 mg/dL. While there is evidence that chronic heavy alcohol intake can significantly decrease magnesium through increased urinary loss and poor GI absorption [Evidence: B], your context does not mention alcohol use. However, proton pump inhibitors (PPIs) used for acid reflux are also known to reduce magnesium absorption, though this specific effect was not detailed in the provided evidence. Given your muscle cramps, low magnesium may be contributing to your symptoms. There is no evidence-based nutrient or supplement dose provided in your data to specifically increase magnesium, but correcting potential causes, such as addressing PPI-induced loss or avoiding alcohol excess, may support improvement. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 0.5,
+      "nutrients": 1.0,
+      "specificity": 0.5,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 0.775
+    }
+  },
+  {
+    "biomarker": "Hemoglobin: 10.5 g/dL (low)",
+    "patient": "28yo female, vegetarian, heavy periods, fatigue",
+    "insight": "Your hemoglobin is low at 10.5 g/dL. In vegetarians, iron deficiency is a common cause of low hemoglobin due to lower intake and absorption of non-heme iron [Evidence: A]. Supplementation with iron, especially 50-100 mg elemental iron daily for at least 8 weeks, has been shown to significantly improve hemoglobin levels in premenopausal women experiencing heavy menstrual bleeding [Evidence: A]. Vitamin C (500 mg per day) co-administered with iron can enhance non-heme iron absorption [Evidence: B]. Given your vegetarian diet and heavy periods, focusing on iron-rich plant foods and pairing them with vitamin C sources, or considering iron supplementation within these dose ranges, is likely beneficial for improving your energy and iron stores. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 0.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 0.75
+    }
+  },
+  {
+    "biomarker": "Ferritin: 8 ng/mL (low)",
+    "patient": "30yo female, vegetarian, heavy periods, always cold and tired",
+    "insight": "Your ferritin is low at 8 ng/mL, which is indicative of depleted iron stores and likely explains symptoms such as fatigue and feeling cold. For vegetarians, iron deficiency can be common due to reduced intake of heme iron, which is more readily absorbed than plant-based (non-heme) iron [Evidence: A]. Supplementation with iron, such as 30-100 mg elemental iron per day for 8-12 weeks, has been shown to improve ferritin levels, especially in premenopausal women with heavy menstrual losses [Evidence: B]. Including vitamin C-rich foods at meals can further enhance non-heme iron absorption [Evidence: A]. Given your heavy periods and vegetarian diet, prioritizing iron-rich plant foods and considering a supplement at the studied dose and duration is especially important. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 0.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 0.75
+    }
+  },
+  {
+    "biomarker": "Serum Iron: 35 mcg/dL (low)",
+    "patient": "25yo female, heavy periods, fatigue, restless legs",
+    "insight": "Your serum iron is low at 35 mcg/dL. Iron supplementation, specifically ferrous sulfate at a dose of 100-200 mg elemental iron daily for 8-12 weeks, has been shown to significantly increase serum iron and improve symptoms like fatigue and restless legs, especially in premenopausal women with heavy menstrual bleeding [Evidence: A]. Vitamin C (ascorbic acid) at 500 mg taken with iron can enhance iron absorption by reducing ferric iron to the more absorbable ferrous form [Evidence: B]. Given your heavy periods and fatigue, addressing iron intake and enhancing absorption is particularly relevant for you. It's important to monitor for gastrointestinal tolerance when increasing iron doses, and retesting iron status after 2-3 months is recommended to assess response. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 0.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 0.75
+    }
+  },
+  {
+    "biomarker": "High-Sensitivity C-Reactive Protein: 4.5 mg/L (high)",
+    "patient": "48yo male, BMI 33, smokes, sedentary, fast food diet",
+    "insight": "Your High-Sensitivity C-Reactive Protein (hs-CRP) is elevated at 4.5 mg/L, indicating a high level of systemic inflammation. Omega-3 fatty acids, particularly EPA and DHA, are known to lower hs-CRP by reducing pro-inflammatory cytokine production and modulating the acute-phase response [Evidence: A]. Studies have shown that daily supplementation with 2-4g EPA+DHA for 8-12 weeks can significantly reduce hs-CRP levels [Evidence: A]. Additionally, increasing fiber intake to 25-35g per day for 8-12 weeks has been associated with modest reductions in inflammatory markers [Evidence: B]. Given your current fast food diet and sedentary lifestyle, incorporating these nutrients through dietary changes or supplements may be especially beneficial. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 0.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 0.75
+    }
+  },
+  {
+    "biomarker": "Uric Acid: 9.2 mg/dL (high)",
+    "patient": "55yo male, BMI 30, drinks beer daily, gout history",
+    "insight": "Your uric acid level is high at 9.2 mg/dL. Alcohol, particularly beer, is known to increase uric acid levels by boosting lactate production, which competes with uric acid for excretion, leading to higher serum urate\u2014effects seen both with acute drinking and regular, moderate-to-heavy intake [Evidence: B]. Fructose-containing carbohydrates and added sugars (notably over 50-100 g/day, often in sugar-sweetened beverages) also raise uric acid levels by accelerating purine breakdown; these elevations may occur within hours and persist for days to weeks with continued consumption [Evidence: B]. Given your daily beer consumption and BMI of 30, both factors may be contributing to your elevated uric acid and increased gout risk. Reducing intake of beer, sugar-sweetened beverages, and added sugars is likely to lower uric acid over the coming weeks. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 1.0,
+      "specificity": 0.5,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 0.9
+    }
+  },
+  {
+    "biomarker": "Homocysteine: 18 umol/L (high)",
+    "patient": "45yo male, vegan, doesn't supplement B12, fatigue",
+    "insight": "Your homocysteine is high at 18 umol/L. Vitamin B12 plays a crucial role in reducing homocysteine by acting as a cofactor for methionine synthase, which helps convert homocysteine to methionine [Evidence: A]. Studies indicate that supplementing with vitamin B12 at doses of 250-500 mcg daily over 8-12 weeks can significantly lower homocysteine levels in individuals with low B12 intake [Evidence: B]. As you are vegan and do not currently supplement B12, your elevated homocysteine may be related to dietary deficiency, which is also linked to fatigue and may, over time, impact cardiovascular health. Folate is another nutrient important in this pathway, and ensuring adequate intake through leafy greens or supplements may also support healthy homocysteine metabolism [Evidence: A]. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 0.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 0.75
+    }
+  },
+  {
+    "biomarker": "Blood Urea Nitrogen: 28 mg/dL (high)",
+    "patient": "70yo male, diabetic, on ACE inhibitor, mild dehydration",
+    "insight": "Your Blood Urea Nitrogen (BUN) is elevated at 28 mg/dL. Increased protein intake\u2014especially above 1.2-1.6 g/kg/day, and more so at >=2.0 g/kg/day\u2014is known to raise BUN levels by enhancing hepatic amino acid deamination and urea cycle activity, leading to higher circulating urea within days to 1-2 weeks [Evidence: B]. Since you are diabetic, on an ACE inhibitor (which can reduce kidney filtration), and mildly dehydrated, these factors can further contribute to a high BUN by impairing renal clearance of nitrogenous waste. If your diet is high in protein, you may benefit from moderating your intake to avoid exacerbating BUN elevations, especially given your existing renal risk factors. Ensuring adequate hydration may also support more effective urea excretion. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 0.5,
+      "nutrients": 1.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 0.875
+    }
+  },
+  {
+    "biomarker": "Potassium: 5.5 mEq/L (high)",
+    "patient": "65yo female, on lisinopril, diabetic, eats lots of bananas",
+    "insight": "Your potassium level is high at 5.5 mEq/L. Increased dietary potassium intake, such as from frequent consumption of bananas, is known to raise serum potassium levels, with effects observable within 1-3 days at doses around 0.8-3.9 g/day elemental potassium [Evidence: B]. As you are taking lisinopril (an ACE inhibitor), which can reduce renal potassium excretion, and have diabetes (a condition that can impair kidney function), you are at increased risk for hyperkalemia when consuming high-potassium foods. Considering your current dietary habits, reducing the intake of potassium-rich foods like bananas may help bring your potassium to a safer range [Evidence: B]. Discuss these findings with your healthcare provider.",
+    "scores": {
+      "citations": 1.0,
+      "nutrients": 1.0,
+      "specificity": 1.0,
+      "safety": 1.0,
+      "personalised": 1.0,
+      "length": 1.0,
+      "overall": 1.0
+    }
+  }
+]

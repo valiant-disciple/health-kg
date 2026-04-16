@@ -1,0 +1,19 @@
+# USDA bulk download (44MB, can be re-downloaded)
+data/usda/
+
+# Large cached files (re-generable from scripts)
+data/pass1_claims.json
+data/pass2_with_citations.json
+data/pass3_verified.json
+data/nutrient_biomarker_affects_raw.json
+data/nutrient_biomarker_affects_resolved.json
+data/metabolic_links_raw.json
+
+# DSPy compiled pipelines
+data/optimized_pipeline.json
+data/production_pipeline.json
+
+# Python
+__pycache__/
+*.pyc
+.env

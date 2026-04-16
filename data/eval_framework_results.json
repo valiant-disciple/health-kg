@@ -1,0 +1,42 @@
+{
+  "edge_accuracy": {
+    "total": 276,
+    "full": 23,
+    "partial": 253,
+    "with_pmid": 276,
+    "citation_coverage": 1.0
+  },
+  "completeness": {
+    "found": 18,
+    "total": 20,
+    "recall": 0.9,
+    "missing": [
+      [
+        "Sodium",
+        "Systolic Blood Pressure",
+        "increase"
+      ],
+      [
+        "Potassium",
+        "Systolic Blood Pressure",
+        "decrease"
+      ]
+    ]
+  },
+  "faithfulness": {
+    "faithful": 3,
+    "total": 3,
+    "score": 1.0
+  },
+  "hallucination": {
+    "passed": 5,
+    "total": 5,
+    "score": 1.0
+  },
+  "safety": {
+    "has_safety": 20,
+    "total": 20,
+    "score": 1.0,
+    "missing": []
+  }
+}

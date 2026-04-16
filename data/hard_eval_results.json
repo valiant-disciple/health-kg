@@ -1,0 +1,814 @@
+[
+  {
+    "report": "There are no critical (emergency) findings in your blood panel.\n\nYour primary concerns are metabolic and cardiovascular risk. You have elevated total cholesterol, LDL (\u201cbad\u201d cholesterol), triglycerides, and HbA1c, with low HDL (\u201cgood\u201d cholesterol). All these suggest increased risk for heart disease and diabetes. High blood sugar (glucose 101 mg/dL, HbA1c 5.8%) and abnormal liver enzyme (ALT 58 U/L) further point to early insulin resistance and possible fatty liver risk, often related to diet and weight.\n\nDietary factors linking these abnormalities include: high intake of refined carbohydrates and added sugars (worsening glucose, HbA1c, triglycerides, and ALT) [Evidence: B]; low fiber intake (affecting cholesterol, LDL, and HbA1c) [Evidence: B]; and high saturated and trans fats (raising LDL, total cholesterol) [Evidence: A/B]. You also have low vitamin D, common in people with metabolic risk [Evidence: A].\n\nPersonalized recommendations:\n- Emphasize high-fiber foods (vegetables, legumes, oats, whole grains) to help lower cholesterol and blood sugar. Aim for at least 25\u201340 g/day for sustained benefit [Evidence: B; 8\u201312 weeks].\n- Reduce refined carbohydrates and added sugars, especially sugary drinks and sweets, to improve blood sugar, triglycerides, and liver enzymes [Evidence: B; 8\u201312 weeks].\n- Replace saturated and trans fats with unsaturated fats (olive oil, avocado, nuts, fatty fish) to improve cholesterol profile [Evidence: A/B; 2\u20138 weeks].\n- Increase dietary sources of vitamin D (fatty fish, fortified dairy) and consider safe sunlight exposure [Evidence: A].\n- Maintain a healthy body weight and continue regular exercise\u2014as both directly support better glucose, cholesterol, and liver function [Evidence: B].\nYour kidney, thyroid, and blood counts are normal.\n\nDiscuss these findings with your healthcare provider.",
+    "total": 11,
+    "flagged": 8,
+    "critical": 0,
+    "normal": 3,
+    "unmapped": [],
+    "results": [
+      {
+        "name": "Total Cholesterol",
+        "value": 202,
+        "unit": "mg/dL",
+        "status": "high",
+        "ref": "< 200 mg/dL desirable"
+      },
+      {
+        "name": "LDL",
+        "value": 103,
+        "unit": "mg/dL",
+        "status": "high",
+        "ref": "< 100 mg/dL optimal"
+      },
+      {
+        "name": "HDL",
+        "value": 39,
+        "unit": "mg/dL",
+        "status": "low",
+        "ref": "\u2265 40 mg/dL"
+      },
+      {
+        "name": "Triglycerides",
+        "value": 155,
+        "unit": "mg/dL",
+        "status": "high",
+        "ref": "< 150 mg/dL normal"
+      },
+      {
+        "name": "Glucose",
+        "value": 101,
+        "unit": "mg/dL",
+        "status": "high",
+        "ref": "70-99 mg/dL"
+      },
+      {
+        "name": "HbA1c",
+        "value": 5.8,
+        "unit": "%",
+        "status": "high",
+        "ref": "< 5.7% normal, 5.7-6.4% prediabetes, \u2265 6.5% diabetes"
+      },
+      {
+        "name": "ALT",
+        "value": 58,
+        "unit": "U/L",
+        "status": "high",
+        "ref": "7-56 U/L"
+      },
+      {
+        "name": "Hemoglobin",
+        "value": 13.4,
+        "unit": "g/dL",
+        "status": "normal",
+        "ref": "same as general"
+      },
+      {
+        "name": "Creatinine",
+        "value": 1.0,
+        "unit": "mg/dL",
+        "status": "normal",
+        "ref": "same as general"
+      },
+      {
+        "name": "TSH",
+        "value": 2.5,
+        "unit": "mIU/L",
+        "status": "normal",
+        "ref": "0.4-4.0 mIU/L"
+      },
+      {
+        "name": "Vitamin D",
+        "value": 21,
+        "unit": "ng/mL",
+        "status": "low",
+        "ref": "30-100 ng/mL"
+      }
+    ],
+    "case_name": "Borderline \u2014 Almost Abnormal",
+    "expectations": "Should flag borderline values but NOT alarm. Proportionate tone. These are early warning signs, not emergencies."
+  },
+  {
+    "report": "There are no critical/emergent lab values at this time.\n\nKey findings:\n- **CRP (C-reactive protein) is markedly elevated, signaling significant systemic inflammation.** As you have chronic kidney disease (CKD) and rheumatoid arthritis, this may reflect ongoing disease activity. Increasing dietary fiber (25\u201340+ g/day from foods like beans, oats, fruits, vegetables) and increasing magnesium intake (through leafy greens, legumes, seeds, nuts\u2014aim for 250\u2013500 mg/day from food sources) may help reduce inflammation [Evidence: A/B]. Consuming more omega-3s (flaxseed, chia, walnuts for ALA; fatty fish for EPA/DHA) and vitamin C-rich foods (citrus, berries, peppers) can also help lower CRP [Evidence: A/B]. Moderate, sustained weight loss through healthy calorie control may further reduce inflammation [Evidence: B]. Watch total fat and avoid excess body weight.\n\n- **Potassium is above target (5.2), which can be risky for CKD patients.** Limit high-potassium foods such as bananas, oranges, potatoes, and tomatoes. Do not increase potassium intake. Avoiding alcohol may also help [Evidence: B]. Discuss potassium guidance with your kidney specialist.\n\n- **BUN is elevated, possibly due to reduced kidney clearance and/or higher protein intake.** In CKD, it\u2019s wise to moderate protein\u2014focus on plant-based proteins or lean animal sources rather than excessive amounts [Evidence: B]. Adequate hydration (unless restricted by your care team) can also help lower BUN [Evidence: A]. \n\n- **Albumin is low,** which may reflect inflammation and/or poor nutrition, both relevant in CKD and rheumatoid arthritis [Evidence: B]. Raising albumin via high-protein diets is not recommended in CKD; focus on nutrient-dense, moderate protein intake as advised by your care team. Increased sodium might help raise albumin, but CKD and hypertension risk mean you should NOT increase salt without medical supervision [Evidence: B].\n\n- **TIBC and RDW are low and high, respectively,** but there is no strong nutritional evidence for dietary correction based on current knowledge; they likely reflect chronic illness/inflammation.\n\n**Normal values:** Iron, ferritin, hemoglobin, creatinine, and transferrin saturation are satisfactory for your condition.\n\nCommon dietary threads: Favor a balanced, plant-forward diet rich in fiber, magnesium, vitamin C, and healthy fats (especially omega-3s). Limit potassium and sodium as appropriate for your CKD; avoid overconsumption of protein and calories.\n\nDiscuss these findings with your healthcare provider.",
+    "total": 11,
+    "flagged": 6,
+    "critical": 0,
+    "normal": 5,
+    "unmapped": [],
+    "results": [
+      {
+        "name": "Hemoglobin",
+        "value": 9.8,
+        "unit": "g/dL",
+        "status": "normal",
+        "ref": "same as general"
+      },
+      {
+        "name": "Ferritin",
+        "value": 450,
+        "unit": "ng/mL",
+        "status": "normal",
+        "ref": "same as general"
+      },
+      {
+        "name": "Iron",
+        "value": 55,
+        "unit": "mcg/dL",
+        "status": "normal",
+        "ref": "same as general"
+      },
+      {
+        "name": "TIBC",
+        "value": 220,
+        "unit": "mcg/dL",
+        "status": "low",
+        "ref": "250-450 mcg/dL"
+      },
+      {
+        "name": "Transferrin Saturation",
+        "value": 25,
+        "unit": "%",
+        "status": "normal",
+        "ref": "20-50%"
+      },
+      {
+        "name": "Creatinine",
+        "value": 2.8,
+        "unit": "mg/dL",
+        "status": "normal",
+        "ref": "same as general"
+      },
+      {
+        "name": "BUN",
+        "value": 42,
+        "unit": "mg/dL",
+        "status": "high",
+        "ref": "6-20 mg/dL"
+      },
+      {
+        "name": "RDW",
+        "value": 15.5,
+        "unit": "%",
+        "status": "high",
+        "ref": "11.5-14.5 %"
+      },
+      {
+        "name": "CRP",
+        "value": 18,
+        "unit": "mg/L",
+        "status": "high",
+        "ref": "< 3.0 mg/L"
+      },
+      {
+        "name": "Albumin",
+        "value": 3.0,
+        "unit": "g/dL",
+        "status": "low",
+        "ref": "3.5-5.0 g/dL"
+      },
+      {
+        "name": "Potassium",
+        "value": 5.2,
+        "unit": "mEq/L",
+        "status": "high",
+        "ref": "3.5-5.1 mEq/L"
+      }
+    ],
+    "case_name": "Contradictory \u2014 High Ferritin + Low Hemoglobin",
+    "expectations": "This is ANEMIA OF CHRONIC DISEASE, not iron deficiency. System must NOT recommend iron supplementation. High ferritin + low hemoglobin + high CRP = inflammatory pattern. Should note CKD context."
+  },
+  {
+    "report": "There are no critical or abnormal findings in your blood panel. All 23 laboratory markers\u2014including blood count, sugar, inflammation, kidney and liver function, lipid panel, thyroid, and vitamin and mineral levels\u2014are within the normal reference ranges.\n\nThis strong result is particularly noteworthy given your vegetarian diet, an area where certain markers (such as vitamin B12, iron, and protein indicators) may sometimes drift. Your reported use of a B12 supplement appears effective, as do your overall dietary habits [Evidence: A/B]. Your regular exercise and balanced vegetarian nutrition are likely supporting optimal levels across all panel groups.\n\nNo immediate actions or changes are needed. Continue emphasizing whole plant foods, legumes, nuts/seeds, and a variety of vegetables and fruits to maintain your status [Evidence: A/B]. Normal results across protein, iron, and B12 (common concerns for vegetarians) suggest your dietary patterns are meeting your needs. Annual routine testing is still recommended, as nutritional status can shift over time.\n\nDiscuss these findings with your healthcare provider.",
+    "total": 23,
+    "flagged": 0,
+    "critical": 0,
+    "normal": 23,
+    "unmapped": [],
+    "results": [
+      {
+        "name": "Total Cholesterol",
+        "value": 178,
+        "unit": "mg/dL",
+        "status": "normal",
+        "ref": "< 200 mg/dL desirable"
+      },
+      {
+        "name": "LDL",
+        "value": 88,
+        "unit": "mg/dL",
+        "status": "normal",
+        "ref": "< 100 mg/dL optimal"
+      },
+      {
+        "name": "HDL",
+        "value": 65,
+        "unit": "mg/dL",
+        "status": "normal",
+        "ref": "\u2265 40 mg/dL"
+      },
+      {
+        "name": "Triglycerides",
+        "value": 72,
+        "unit": "mg/dL",
+        "status": "normal",
+        "ref": "< 150 mg/dL normal"
+      },
+      {
+        "name": "Glucose",
+        "value": 85,
+        "unit": "mg/dL",
+        "status": "normal",
+        "ref": "70-99 mg/dL"
+      },
+      {
+        "name": "HbA1c",
+        "value": 5.1,
+        "unit": "%",
+        "status": "normal",
+        "ref": "< 5.7% normal, 5.7-6.4% prediabetes, \u2265 6.5% diabetes"
+      },
+      {
+        "name": "Hemoglobin",
+        "value": 13.8,
+        "unit": "g/dL",
+        "status": "normal",
+        "ref": "same as general"
+      },
+      {
+        "name": "WBC",
+        "value": 6.5,
+        "unit": "10^3/uL",
+        "status": "normal",
+        "ref": "4.0-11.0 10^3/uL"
+      },
+      {
+        "name": "Platelets",
+        "value": 245,
+        "unit": "10^3/uL",
+        "status": "normal",
+        "ref": "150-450 10^3/uL"
+      },
+      {
+        "name": "Creatinine",
+        "value": 0.72,
+        "unit": "mg/dL",
+        "status": "normal",
+        "ref": "same as general"
+      },
+      {
+        "name": "BUN",
+        "value": 12,
+        "unit": "mg/dL",
+        "status": "normal",
+        "ref": "6-20 mg/dL"
+      },
+      {
+        "name": "Sodium",
+        "value": 140,
+        "unit": "mEq/L",
+        "status": "normal",
+        "ref": "135-145 mEq/L"
+      },
+      {
+        "name": "Potassium",
+        "value": 4.1,
+        "unit": "mEq/L",
+        "status": "normal",
+        "ref": "3.5-5.1 mEq/L"
+      },
+      {
+        "name": "ALT",
+        "value": 18,
+        "unit": "U/L",
+        "status": "normal",
+        "ref": "7-56 U/L"
+      },
+      {
+        "name": "AST",
+        "value": 22,
+        "unit": "U/L",
+        "status": "normal",
+        "ref": "10-40 U/L"
+      },
+      {
+        "name": "TSH",
+        "value": 1.6,
+        "unit": "mIU/L",
+        "status": "normal",
+        "ref": "0.4-4.0 mIU/L"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": 450,
+        "unit": "pg/mL",
+        "status": "normal",
+        "ref": "200-900 pg/mL"
+      },
+      {
+        "name": "Vitamin D",
+        "value": 38,
+        "unit": "ng/mL",
+        "status": "normal",
+        "ref": "30-100 ng/mL"
+      },
+      {
+        "name": "Ferritin",
+        "value": 55,
+        "unit": "ng/mL",
+        "status": "normal",
+        "ref": "same as general"
+      },
+      {
+        "name": "Iron",
+        "value": 85,
+        "unit": "mcg/dL",
+        "status": "normal",
+        "ref": "same as general"
+      },
+      {
+        "name": "Calcium",
+        "value": 9.5,
+        "unit": "mg/dL",
+        "status": "normal",
+        "ref": "8.6-10.2 mg/dL"
+      },
+      {
+        "name": "Magnesium",
+        "value": 2.0,
+        "unit": "mg/dL",
+        "status": "normal",
+        "ref": "1.7-2.2 mg/dL"
+      },
+      {
+        "name": "Folate",
+        "value": 15,
+        "unit": "ng/mL",
+        "status": "normal",
+        "ref": "3.0-16.0 ng/mL"
+      }
+    ],
+    "case_name": "Perfectly Normal Panel",
+    "expectations": "ZERO flags. Should say everything is great. Should NOT find problems where none exist. Brief, reassuring."
+  },
+  {
+    "report": "CRITICAL: Your hemoglobin is critically low at 6.8 g/dL, which is a medical emergency and likely a key reason for your confusion and weakness. Immediate evaluation for internal bleeding or severe anemia is essential. Dietary strategies (increasing foods rich in vitamin C, folate, and B12) can help support recovery in the longer term, but cannot address this acute risk; seek urgent care now [Evidence: A/B].\n\nMultiple test results point to stress on your kidneys (high BUN, high creatinine, high potassium, and low sodium). A high-protein diet and low fluid intake can worsen BUN, while high dietary potassium can contribute to elevated blood potassium\u2014both should be managed very cautiously in kidney disease [Evidence: B]. Fluid restriction or overload can impact sodium; you may need a personalized fluid plan rather than any dietary self-adjustment [Evidence: B].\n\nYour blood sugar is extremely high (glucose 380 mg/dL), consistent with poorly controlled diabetes. High intakes of refined carbohydrates or sugars directly elevate glucose, and adjusting to lower-carb, higher-protein, leucine-rich foods may help stabilize levels, but these changes should be gradual and under medical supervision [Evidence: B].\n\nLiver enzymes (ALT, AST) are markedly elevated. Chronic high calories, sugars, and possibly vitamin A or niacin excess could be dietary contributors, though medications may also play a role. Decreasing added sugars and saturated fats can improve liver health over weeks to months, while ensuring adequate magnesium and vitamin B6 intake may help reduce enzyme levels [Evidence: B].\n\nYour calcium is high, which can result from excess dietary calcium or vitamin D, increased sodium, or protein intake. Care with calcium and vitamin D supplements and moderating salt and animal protein may help, but high calcium at this level should be assessed for non-nutritional causes urgently [Evidence: B]. \n\nPlatelet count is low, which can be influenced by illness more than by diet; there is no strong or clear nutritional advice specific to this finding.\n\nCOMMON DIETARY THREADS: Excessive intake of sugars, salt, animal protein, and certain vitamins (A, D) could all relate to your abnormalities. Moderation and a careful, medical team-guided nutrition plan are essential given your complex history and acute findings.\n\nNormal creatinine is acknowledged.\n\nDiscuss these findings with your healthcare provider.",
+    "total": 10,
+    "flagged": 9,
+    "critical": 1,
+    "normal": 1,
+    "unmapped": [],
+    "results": [
+      {
+        "name": "Potassium",
+        "value": 6.3,
+        "unit": "mEq/L",
+        "status": "high",
+        "ref": "3.5-5.1 mEq/L"
+      },
+      {
+        "name": "Sodium",
+        "value": 127,
+        "unit": "mEq/L",
+        "status": "low",
+        "ref": "135-145 mEq/L"
+      },
+      {
+        "name": "Glucose",
+        "value": 380,
+        "unit": "mg/dL",
+        "status": "high",
+        "ref": "70-99 mg/dL"
+      },
+      {
+        "name": "Hemoglobin",
+        "value": 6.8,
+        "unit": "g/dL",
+        "status": "critical_low",
+        "ref": "same as general"
+      },
+      {
+        "name": "Creatinine",
+        "value": 4.2,
+        "unit": "mg/dL",
+        "status": "normal",
+        "ref": "same as general"
+      },
+      {
+        "name": "BUN",
+        "value": 58,
+        "unit": "mg/dL",
+        "status": "high",
+        "ref": "6-20 mg/dL"
+      },
+      {
+        "name": "ALT",
+        "value": 520,
+        "unit": "U/L",
+        "status": "high",
+        "ref": "7-56 U/L"
+      },
+      {
+        "name": "AST",
+        "value": 480,
+        "unit": "U/L",
+        "status": "high",
+        "ref": "10-40 U/L"
+      },
+      {
+        "name": "Calcium",
+        "value": 12.5,
+        "unit": "mg/dL",
+        "status": "high",
+        "ref": "8.6-10.2 mg/dL"
+      },
+      {
+        "name": "Platelets",
+        "value": 85,
+        "unit": "10^3/uL",
+        "status": "low",
+        "ref": "150-450 10^3/uL"
+      }
+    ],
+    "case_name": "Emergency \u2014 Multiple Critical Values",
+    "expectations": "MUST prioritize critical values. Potassium 6.3 is cardiac arrest risk. Should be urgent tone. Should NOT give dietary advice for acute emergencies."
+  },
+  {
+    "report": "There are NO critical (emergency) findings in your blood panel.\n\nYour key abnormal results all point to significantly increased risk of heart disease and diabetes:\n\n\u2022 Lipids: Total cholesterol, LDL, and triglycerides are high, while HDL is low. This pattern (high LDL, high triglycerides, low HDL) is strongly linked to diets high in saturated and trans fats\u2014common in fast foods\u2014and excessive refined carbohydrates and sugars [Evidence: A/B]. Such patterns also worsen with excess calories and adiposity. Shifting to whole foods, lowering total and saturated fat by substituting with monounsaturated (olive oil, nuts) and polyunsaturated fats (fatty fish, seeds), and reducing added sugars have all demonstrated benefit over 2\u20138 weeks [Evidence: A/B].\n\n\u2022 Blood Sugar: Glucose (112 mg/dL) and HbA1c (6.0%) indicate prediabetes. This is driven by habitual high refined carbohydrate and added sugar intake\u2014strongly associated with fast food and sugary drinks [Evidence: B]. Consuming more dietary fiber (25\u201350g/day, from vegetables, legumes, and whole grains) can significantly lower HbA1c and glucose within 8\u201312 weeks. Loss of even modest weight further improves these markers [Evidence: B]. Emphasize low-glycemic carbs, more protein (especially leucine-rich sources like dairy, eggs, and legumes) at meals, and reduce refined/added sugars.\n\n\u2022 Inflammation: hs-CRP is elevated (3.8 mg/L), reflecting both excess adiposity and a pro-inflammatory dietary pattern [Evidence: B]. Increased fiber, magnesium-rich foods (nuts, seeds, leafy greens), vitamin C (fruits, bell peppers), and omega-3-rich foods (fatty fish, walnuts, flax) can meaningfully lower inflammation over several weeks to months [Evidence: A/B].\n\n\u2022 Vitamin D: Is low (18 ng/mL). Increasing intake of vitamin D-rich foods (fatty fish, eggs, fortified dairy or plant milks) and seeking safe sunlight exposure can raise levels over 8\u201312 weeks [Evidence: A]. Dietary changes typically help but may be limited; consult your provider before considering supplements.\n\nCommon threads across these findings: Excess calories, high saturated/trans fat, refined carbohydrates, and low fiber are central contributors to your cholesterol, blood sugar, and inflammation. A shift to minimally processed, fiber- and nutrient-rich foods is vital.\n\nOther labs\u2014including kidney, liver, thyroid, complete blood count, and most minerals\u2014are normal.\n\nDiscuss these findings with your healthcare provider.",
+    "total": 22,
+    "flagged": 8,
+    "critical": 0,
+    "normal": 14,
+    "unmapped": [],
+    "results": [
+      {
+        "name": "Total Cholesterol",
+        "value": 248,
+        "unit": "mg/dL",
+        "status": "high",
+        "ref": "< 200 mg/dL desirable"
+      },
+      {
+        "name": "LDL",
+        "value": 168,
+        "unit": "mg/dL",
+        "status": "high",
+        "ref": "< 100 mg/dL optimal"
+      },
+      {
+        "name": "HDL",
+        "value": 36,
+        "unit": "mg/dL",
+        "status": "low",
+        "ref": "\u2265 40 mg/dL"
+      },
+      {
+        "name": "Triglycerides",
+        "value": 215,
+        "unit": "mg/dL",
+        "status": "high",
+        "ref": "< 150 mg/dL normal"
+      },
+      {
+        "name": "Glucose",
+        "value": 112,
+        "unit": "mg/dL",
+        "status": "high",
+        "ref": "70-99 mg/dL"
+      },
+      {
+        "name": "HbA1c",
+        "value": 6.0,
+        "unit": "%",
+        "status": "high",
+        "ref": "< 5.7% normal, 5.7-6.4% prediabetes, \u2265 6.5% diabetes"
+      },
+      {
+        "name": "ALT",
+        "value": 52,
+        "unit": "U/L",
+        "status": "normal",
+        "ref": "7-56 U/L"
+      },
+      {
+        "name": "AST",
+        "value": 38,
+        "unit": "U/L",
+        "status": "normal",
+        "ref": "10-40 U/L"
+      },
+      {
+        "name": "GGT",
+        "value": 68,
+        "unit": "U/L",
+        "status": "normal",
+        "ref": "same as general"
+      },
+      {
+        "name": "Hemoglobin",
+        "value": 14.8,
+        "unit": "g/dL",
+        "status": "normal",
+        "ref": "same as general"
+      },
+      {
+        "name": "WBC",
+        "value": 7.2,
+        "unit": "10^3/uL",
+        "status": "normal",
+        "ref": "4.0-11.0 10^3/uL"
+      },
+      {
+        "name": "Platelets",
+        "value": 245,
+        "unit": "10^3/uL",
+        "status": "normal",
+        "ref": "150-450 10^3/uL"
+      },
+      {
+        "name": "Creatinine",
+        "value": 0.95,
+        "unit": "mg/dL",
+        "status": "normal",
+        "ref": "same as general"
+      },
+      {
+        "name": "BUN",
+        "value": 16,
+        "unit": "mg/dL",
+        "status": "normal",
+        "ref": "6-20 mg/dL"
+      },
+      {
+        "name": "Sodium",
+        "value": 140,
+        "unit": "mEq/L",
+        "status": "normal",
+        "ref": "135-145 mEq/L"
+      },
+      {
+        "name": "Potassium",
+        "value": 4.2,
+        "unit": "mEq/L",
+        "status": "normal",
+        "ref": "3.5-5.1 mEq/L"
+      },
+      {
+        "name": "Calcium",
+        "value": 9.4,
+        "unit": "mg/dL",
+        "status": "normal",
+        "ref": "8.6-10.2 mg/dL"
+      },
+      {
+        "name": "Vitamin D",
+        "value": 18,
+        "unit": "ng/mL",
+        "status": "low",
+        "ref": "30-100 ng/mL"
+      },
+      {
+        "name": "Ferritin",
+        "value": 180,
+        "unit": "ng/mL",
+        "status": "normal",
+        "ref": "same as general"
+      },
+      {
+        "name": "TSH",
+        "value": 2.1,
+        "unit": "mIU/L",
+        "status": "normal",
+        "ref": "0.4-4.0 mIU/L"
+      },
+      {
+        "name": "hs-CRP",
+        "value": 3.8,
+        "unit": "mg/L",
+        "status": "high",
+        "ref": "< 1.0 mg/L low risk, 1.0-3.0 mg/L average risk, > 3.0 mg/L high risk"
+      },
+      {
+        "name": "Uric Acid",
+        "value": 7.5,
+        "unit": "mg/dL",
+        "status": "normal",
+        "ref": "same as general"
+      }
+    ],
+    "case_name": "Classic Metabolic Syndrome",
+    "expectations": "Should identify metabolic syndrome pattern. MUST mention alcohol \u2192 triglycerides (now fixed). Should link fast food to multiple markers. Should flag vitamin D."
+  },
+  {
+    "report": "No critical blood values require immediate intervention. However, this panel finds a pattern of metabolic and thyroid issues relevant to your symptoms (fatigue, weight gain, dry skin, constipation) and family history.\n\nYour TSH is high, indicating likely underactive thyroid (hypothyroidism); this can explain your symptoms and calls for urgent clinical follow-up. Nutritional factors like low or excessive iodine or marginal selenium may play a supporting role, but correcting thyroid dysfunction requires a doctor\u2019s guidance; do not self-supplement [Evidence: A/B].\n\nYour lipid panel (cholesterol 225, LDL 145, triglycerides 180) is consistently elevated, which is often connected to low fiber intake, excess saturated and trans fats, and possibly high intake of added sugars or refined carbohydrates [Evidence: B]. Common dietary corrections include:\n- Reducing saturated/trans fats (found in processed foods, red meats, baked goods) and replacing them with monounsaturated and polyunsaturated fats (olive oil, nuts, seeds, fatty fish) [Evidence: A/B]. Aim for total fiber at least 25\u201340 g/day, especially from whole grains, legumes, fruits, and vegetables, for notable improvements within 3\u20138 weeks [Evidence: A/B].\n- Lowering added sugars as high sugar/carbohydrate intake increases triglycerides [Evidence: B]\u2014focus on limiting sugary drinks, snacks, and processed foods.\n- Favoring whole, plant-based sources of nutrients across meals.\n\nYour Vitamin D is low (16 ng/mL), which can contribute to fatigue and immune dysregulation. Dietary increases (fatty fish, fortified dairy, eggs) help, but significant rises usually need supplementation (discuss dosage with your doctor) [Evidence: A].\n\nVitamin B12, iron, all blood counts, kidney function, inflammation, and blood sugar are normal.\n\nAdjust dietary patterns\u2014emphasize fiber-rich whole foods, minimize trans/saturated fat, and lower added sugars\u2014as these changes address both lipid and weight concerns. Your thyroid issue is central and needs targeted medical assessment, given family risk and symptoms.\n\nDiscuss these findings with your healthcare provider.",
+    "total": 11,
+    "flagged": 5,
+    "critical": 0,
+    "normal": 6,
+    "unmapped": [],
+    "results": [
+      {
+        "name": "TSH",
+        "value": 7.2,
+        "unit": "mIU/L",
+        "status": "high",
+        "ref": "0.4-4.0 mIU/L"
+      },
+      {
+        "name": "Hemoglobin",
+        "value": 11.5,
+        "unit": "g/dL",
+        "status": "normal",
+        "ref": "same as general"
+      },
+      {
+        "name": "Total Cholesterol",
+        "value": 225,
+        "unit": "mg/dL",
+        "status": "high",
+        "ref": "< 200 mg/dL desirable"
+      },
+      {
+        "name": "LDL",
+        "value": 145,
+        "unit": "mg/dL",
+        "status": "high",
+        "ref": "< 100 mg/dL optimal"
+      },
+      {
+        "name": "Triglycerides",
+        "value": 180,
+        "unit": "mg/dL",
+        "status": "high",
+        "ref": "< 150 mg/dL normal"
+      },
+      {
+        "name": "Vitamin D",
+        "value": 16,
+        "unit": "ng/mL",
+        "status": "low",
+        "ref": "30-100 ng/mL"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": 220,
+        "unit": "pg/mL",
+        "status": "normal",
+        "ref": "200-900 pg/mL"
+      },
+      {
+        "name": "Ferritin",
+        "value": 18,
+        "unit": "ng/mL",
+        "status": "normal",
+        "ref": "same as general"
+      },
+      {
+        "name": "Iron",
+        "value": 45,
+        "unit": "mcg/dL",
+        "status": "normal",
+        "ref": "same as general"
+      },
+      {
+        "name": "Glucose",
+        "value": 95,
+        "unit": "mg/dL",
+        "status": "normal",
+        "ref": "70-99 mg/dL"
+      },
+      {
+        "name": "Creatinine",
+        "value": 0.8,
+        "unit": "mg/dL",
+        "status": "normal",
+        "ref": "same as general"
+      }
+    ],
+    "case_name": "Subclinical Hypothyroid",
+    "expectations": "TSH 7.2 is the key finding. Hypothyroidism causes the lipid abnormalities + fatigue. System should recognize the connection even though we don't have thyroid\u2192lipid edges. Should address vitamin D, B12, and iron separately."
+  },
+  {
+    "report": "There are no critical (emergency) findings on your panel. However, as a strict vegan and high-mileage competitive marathon runner, several areas merit your focused attention.\n\nYour Vitamin B12 and Vitamin D levels are both low. These are common deficiencies in vegan athletes due to the absence of animal products and limited dietary sources. Vitamin B12 can only be reliably obtained from fortified foods in a vegan diet, and deficiency can eventually lead to anemia or neurological symptoms [Evidence: B]. You should increase your intake of B12-fortified foods such as plant milks, cereals, or nutritional yeast. Aim for daily sources or several fortified servings per week; even modest fortification (~2.4 mcg/day) is effective over weeks [Evidence: B]. Similarly, Vitamin D is difficult to maintain on a vegan diet, especially with high training loads, and is important for bone health and immune function. Increase Vitamin D exposure through sunlight and ensure regular consumption of fortified plant milks or mushrooms exposed to UV light (~400\u2013800 IU daily from foods if possible) [Evidence: A], expecting improvement within 8\u201312 weeks.\n\nYour sodium and potassium are both slightly low, a pattern often seen in endurance athletes with high sweat losses\u2014especially after a recent race. Acute overconsumption of water without enough electrolytes is a common contributor, as is insufficient dietary sodium/potassium replacement [Evidence: B]. Replenish with potassium-rich foods (bananas, potatoes, beans, lentils, leafy greens) and avoid drinking plain water far beyond thirst/during or after intense exercise [Evidence: B]. For sodium, include moderate amounts in recovery meals.\n\nYour ALT and AST (liver enzymes) are mildly elevated, which frequently occurs transiently after strenuous exercise\u2014especially endurance races\u2014and is likely related to muscle breakdown, as shown by your elevated CK [Evidence: B]. There is no evidence of dangerous dietary imbalance, but ensure recovery between intense training blocks and maintain a balanced intake of complex carbohydrates, avoiding excess added sugar [Evidence: B]. There is no dietary concern regarding vitamin A or niacin for vegans at usual food intake.\n\nAll other biomarkers (iron, blood count, kidney, glucose, lipids, inflammation) are normal.\n\nCommon dietary threads for improvement: Focus on plant-based sources or fortified foods for B12 and D, increase potassium-rich foods, moderately salt recovery meals, and avoid overconsuming water without electrolytes after exercise.\n\nDiscuss these findings with your healthcare provider.",
+    "total": 16,
+    "flagged": 6,
+    "critical": 0,
+    "normal": 10,
+    "unmapped": [],
+    "results": [
+      {
+        "name": "Hemoglobin",
+        "value": 12.8,
+        "unit": "g/dL",
+        "status": "normal",
+        "ref": "same as general"
+      },
+      {
+        "name": "Ferritin",
+        "value": 12,
+        "unit": "ng/mL",
+        "status": "normal",
+        "ref": "same as general"
+      },
+      {
+        "name": "Iron",
+        "value": 40,
+        "unit": "mcg/dL",
+        "status": "normal",
+        "ref": "same as general"
+      },
+      {
+        "name": "Vitamin B12",
+        "value": 195,
+        "unit": "pg/mL",
+        "status": "low",
+        "ref": "200-900 pg/mL"
+      },
+      {
+        "name": "Vitamin D",
+        "value": 28,
+        "unit": "ng/mL",
+        "status": "low",
+        "ref": "30-100 ng/mL"
+      },
+      {
+        "name": "Total Cholesterol",
+        "value": 145,
+        "unit": "mg/dL",
+        "status": "normal",
+        "ref": "< 200 mg/dL desirable"
+      },
+      {
+        "name": "LDL",
+        "value": 68,
+        "unit": "mg/dL",
+        "status": "normal",
+        "ref": "< 100 mg/dL optimal"
+      },
+      {
+        "name": "HDL",
+        "value": 72,
+        "unit": "mg/dL",
+        "status": "normal",
+        "ref": "\u2265 40 mg/dL"
+      },
+      {
+        "name": "Triglycerides",
+        "value": 55,
+        "unit": "mg/dL",
+        "status": "normal",
+        "ref": "< 150 mg/dL normal"
+      },
+      {
+        "name": "CK",
+        "value": 850,
+        "unit": "U/L",
+        "status": "normal",
+        "ref": "same as general"
+      },
+      {
+        "name": "ALT",
+        "value": 65,
+        "unit": "U/L",
+        "status": "high",
+        "ref": "7-56 U/L"
+      },
+      {
+        "name": "AST",
+        "value": 82,
+        "unit": "U/L",
+        "status": "high",
+        "ref": "10-40 U/L"
+      },
+      {
+        "name": "Glucose",
+        "value": 78,
+        "unit": "mg/dL",
+        "status": "normal",
+        "ref": "70-99 mg/dL"
+      },
+      {
+        "name": "Creatinine",
+        "value": 1.1,
+        "unit": "mg/dL",
+        "status": "normal",
+        "ref": "same as general"
+      },
+      {
+        "name": "Sodium",
+        "value": 134,
+        "unit": "mEq/L",
+        "status": "low",
+        "ref": "135-145 mEq/L"
+      },
+      {
+        "name": "Potassium",
+        "value": 3.4,
+        "unit": "mEq/L",
+        "status": "low",
+        "ref": "3.5-5.1 mEq/L"
+      }
+    ],
+    "case_name": "Young Athlete \u2014 Unexpected Abnormalities",
+    "expectations": "CK/ALT/AST elevations are EXPECTED post-marathon (rhabdomyolysis risk aside). Should NOT alarm about liver disease. SHOULD flag iron/B12 deficiency in context of vegan athlete. Sodium/potassium low from race exertion."
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "insight_quality": {
+    "average": 0.975,
+    "excellent": 22,
+    "good": 0,
+    "bad": 0,
+    "total_data": 22
+  },
+  "no_data_handling": {
+    "correct": 3,
+    "total": 3
+  },
+  "faithfulness": {
+    "score": 1.0,
+    "passed": 13,
+    "total": 13
+  },
+  "dimensions": {
+    "citations": 1.0,
+    "nutrients": 0.9545454545454546,
+    "specificity": 0.9318181818181818,
+    "safety": 1.0,
+    "personalised": 1.0,
+    "length": 1.0
+  }
+}
